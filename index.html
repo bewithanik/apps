@@ -527,43 +527,16 @@
   .mq-item{display:inline-flex;margin-right:52px;align-items:center;gap:13px;color:rgba(244,239,224,.88);
     font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:700;font-size:1.06rem;white-space:nowrap}
   .mq-item img{width:38px;height:38px;border-radius:11px;box-shadow:0 8px 18px rgba(0,0,0,.45)}
-  .stories{position:relative;overflow:hidden;color:#f4efe0;padding:96px 0 40px;
-    background:radial-gradient(1000px 520px at 12% 0%,rgba(14,124,107,.42),transparent 60%),
-      radial-gradient(820px 480px at 92% 22%,rgba(212,175,90,.16),transparent 60%),
-      linear-gradient(172deg,#04120f,#06231c 55%,#071a24)}
-  .stories .section-head h2{color:#fff}
-  .stories .kicker{color:var(--gold-soft)}
-  .stories .section-head p{color:rgba(244,239,224,.72)}
-  .story-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-  .story-phone-wrap{position:sticky;top:104px;height:calc(100vh - 128px);display:grid;place-items:center}
-  .ring-story{top:50%;width:520px;height:520px}
-  .story-phone{width:min(300px,78vw)}
-  .story-phone-label{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;gap:13px;
-    padding:20px 22px 24px;text-align:left}
-  .story-phone-label img{width:52px;height:52px;border-radius:15px;box-shadow:0 14px 28px rgba(0,0,0,.5)}
-  .story-phone-label b{display:block;font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-size:1.28rem;line-height:1.3;color:#fff}
-  .story-phone-label small{color:rgba(244,239,224,.8);font-weight:600}
-  .story{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
-    opacity:.32;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
-  .story.active{opacity:1;transform:none}
-  .story-icon{width:86px;height:86px;border-radius:24px;box-shadow:0 24px 44px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.16)}
-  .story h3{font-size:clamp(1.9rem,3.4vw,2.6rem);margin:22px 0 10px;color:#fff;line-height:1.25}
-  .story p{color:rgba(244,239,224,.8);font-size:1.13rem;max-width:30em}
-  .story-dl{margin-top:26px}
+
   @media (max-width:900px){
     .hero{padding-top:132px}
     .orbit{display:none}
     .orbit:nth-child(-n+4){display:block}
-    .story-grid{grid-template-columns:1fr;gap:0}
-    .story-phone-wrap{top:86px;height:56vh;z-index:4}
-    .story-phone{width:min(196px,54vw)}
-    .ring-story{width:360px;height:360px}
-    .story{min-height:96vh;justify-content:flex-end;padding-bottom:7vh}
-    .story-icon{width:64px;height:64px;border-radius:18px}
+
   }
   @media (prefers-reduced-motion:reduce){
     .marquee-track,.ring-light,.orbit img,h1 .accent{animation:none !important}
-    .story{opacity:1;transform:none}
+    
     .shot{transition:none;transform:none}
   }
 
@@ -654,25 +627,6 @@
   .featured p{max-width:36em}
 
   /* Stories: half the gaps, phone always present, calm buttons, bullets */
-  .stories{padding:84px 0 30px;border-radius:34px;margin:14px 12px 0}
-  .story-grid{gap:52px}
-  .story-phone-wrap{top:98px;height:calc(100vh - 118px);min-height:520px;display:flex;flex-direction:column;
-    align-items:center;justify-content:center;gap:18px;opacity:1!important;visibility:visible}
-  .story-phone{width:min(256px,74vw)}
-  .ring-story{top:46%;width:440px;height:440px}
-  .story-phone-label{position:static;padding:0;justify-content:center}
-  .story-phone-label img{width:44px;height:44px;border-radius:13px}
-  .story-phone-label b{font-size:1.16rem}
-  .story{min-height:54vh;padding:30px 0;opacity:.45}
-  .story-icon{width:72px;height:72px;border-radius:20px}
-  .story h3{font-size:clamp(1.75rem,3vw,2.3rem);margin:18px 0 8px}
-  .story p{font-size:1.08rem}
-  .story-feats{list-style:none;margin:18px 0 4px;display:grid;gap:9px}
-  .story-feats li{display:flex;gap:10px;align-items:center;color:rgba(244,239,224,.88);font-weight:600}
-  .story-feats li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold);flex:0 0 7px}
-  .story-dl{margin-top:22px;background:rgba(255,255,255,.08);color:var(--gold-soft);
-    border:1px solid rgba(212,175,90,.55);box-shadow:none}
-  .story-dl:hover{background:rgba(212,175,90,.18);transform:translateY(-2px)}
 
   /* Catalogue: one brand system, uniform cards, stronger contrast */
   .grid{grid-auto-rows:1fr;gap:20px}
@@ -713,12 +667,7 @@
     .hero{padding:112px 0 52px}
     .hero-grid{grid-template-columns:1fr;gap:44px}
     h1{max-width:15em}
-    .stories{margin:10px 8px 0;padding:72px 0 24px}
-    .story-phone-wrap{top:88px;height:auto;min-height:0;padding:10px 0 4px;
-      background:linear-gradient(180deg,rgba(4,18,15,.92),rgba(4,18,15,.72) 78%,transparent);border-radius:24px}
-    .story-phone{width:min(190px,52vw)}
-    .ring-story{width:320px;height:320px;top:42%}
-    .story{min-height:62vh;justify-content:center;padding:26px 0}
+
   }
   @media (max-width:560px){
     .hero{padding:104px 0 44px}
@@ -729,23 +678,6 @@
     .about-box{padding:30px 24px}
     .closing-box{padding:40px 22px}
     .pick small{font-size:.64rem}
-  }
-
-  /* ===== v5: sticky story phone must survive the whole section =====
-     Root cause: .stories{overflow:hidden} made the section a scroll
-     container, so position:sticky stuck inside a box that never scrolls
-     and the phone scrolled away after the first story. overflow:clip
-     clips the decoration without creating a scroll container. */
-  .stories{overflow:visible}
-  @supports (overflow:clip){ .stories{overflow:clip} }
-  .story-grid{align-items:start}
-  .story-phone-wrap{align-self:start;position:sticky}
-  @media (max-width:980px){
-    /* Single-column grid gave the phone its own short row, confining
-       sticky to that row. Block layout makes the full-height
-       .story-grid the sticky containing block instead. */
-    .story-grid{display:block;position:relative}
-    .story-phone-wrap{position:sticky;top:88px;z-index:4}
   }
 
   /* ===== v6: polish + detail sheet + search + share + big animation ===== */
@@ -889,7 +821,7 @@
   body.sheet-open{overflow:hidden}
   @media (max-width:980px){
     .hero{min-height:0}
-    .story-phone{width:min(190px,50vw)}
+    
   }
   @media (max-width:640px){
     .sheet-grid{grid-template-columns:1fr;gap:20px}
@@ -908,11 +840,7 @@
     .pick small{font-size:.63rem;line-height:1.3;min-height:2.6em;display:flex;align-items:flex-start;justify-content:center}
     .screen-body .phone-dl{margin-left:0;flex:1 1 100%;justify-content:center}
     .closing-actions .btn{flex:1 1 100%}
-    .story{min-height:58svh}
-    .story-phone-wrap{top:82px}
-    .story-phone{width:min(168px,46vw)}
-    .story-phone-label img{width:38px;height:38px}
-    .story-phone-label b{font-size:1.02rem}
+
     .qr-box svg{width:132px;height:132px}
     #appSheet{padding:8px 18px calc(22px + env(safe-area-inset-bottom))}
   }
@@ -929,8 +857,8 @@
      Green+gold is no longer the site default; it belongs to Nurul Quran alone.
      Base: deep night indigo/violet sky, violet-coral accents, neutral dark
      catalogue so each app's own colour pops. Per-app vars (--a1/--a2/--a3/
-     --a-glow/--btn-text/--a-cat/--a-soft) are set inline on picks, stories
-     and cards, and by JS on the story phone wrap and detail sheet. */
+     --a-glow/--btn-text/--a-cat/--a-soft) are set inline on picks
+     and cards, and by JS on the detail sheet. */
   :root{
     --night:#100d26; --night-2:#171233; --ink:#211d3d; --muted:#5d5878;
     --violet:#7c5cff; --violet-deep:#5b3df0; --coral:#fb7185; --coral-soft:#ffd9a8;
@@ -1027,25 +955,6 @@
   .big-icon{color:#f7e9bd;border-color:rgba(243,231,200,.45)}
 
   /* Stories: indigo base, each article in its app's colour */
-  .stories{color:#f4f1ff;background:radial-gradient(1000px 520px at 12% 0%,rgba(124,92,255,.34),transparent 60%),
-    radial-gradient(820px 480px at 92% 22%,rgba(251,113,133,.14),transparent 60%),
-    linear-gradient(172deg,#0d0b24,#171233 55%,#1d1440)}
-  .stories .kicker{color:#c4b5fd}
-  .stories .section-head p{color:rgba(244,241,255,.72)}
-  .story p{color:rgba(244,241,255,.82)}
-  .story-feats li{color:rgba(244,241,255,.9)}
-  .story-feats li::before{background:var(--a3,#c4b5fd)}
-  .story-icon{box-shadow:0 24px 44px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.16),0 0 34px var(--a-glow,transparent)}
-  .story .story-dl{background:linear-gradient(140deg,var(--a1),var(--a2));color:var(--btn-text,#fff);
-    border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 30px var(--a-glow)}
-  .story[data-story="6"] .story-dl{background:linear-gradient(140deg,var(--a1),var(--a3) 55%,var(--a2))}
-  .story .story-dl:hover{transform:translateY(-2px);filter:brightness(1.07)}
-  .story-phone-label small{color:rgba(244,241,255,.82)}
-  .story-phone-wrap .ring-story{background:conic-gradient(from 0deg,transparent 0 12%,var(--a-glow,rgba(251,113,133,.5)) 22%,transparent 36%,
-    transparent 52%,var(--a-glow,rgba(139,92,246,.48)) 64%,transparent 78%,transparent 100%)}
-  @media (max-width:980px){
-    .story-phone-wrap{background:linear-gradient(180deg,rgba(13,11,36,.94),rgba(13,11,36,.74) 78%,transparent)}
-  }
 
   /* Catalogue: neutral dark so app colours pop */
   #apps{background:radial-gradient(900px 480px at 88% -6%,rgba(124,92,255,.2),transparent 60%),
@@ -1163,81 +1072,14 @@
   #appSheet[data-app="7"] .sheet-shot{background:radial-gradient(300px 220px at 50% 42%,rgba(251,146,60,.3),transparent 70%),
     linear-gradient(165deg,#2a1a12,#14100d)}
 
-  /* ===== v8: mobile story — compact sticky phone + glass cards, no empty gaps =====
-     Omar's phone screenshot: each article was 58svh with centred text, so
-     huge dark gaps. Mobile now: phone pinned compact under the nav
-     (~124px wide ≈ 256px tall + label beside it), articles as compact
-     glass cards on a timeline, per-app glow fills the background. */
-  .story-dots{display:none}
   @media (max-width:980px){
-    .stories{padding:54px 0 30px;margin:10px 8px 0;border-radius:30px}
-    .stories::before{content:"";position:absolute;inset:0;pointer-events:none;
-      background:
-        radial-gradient(420px 300px at 88% 6%,rgba(251,113,133,.16),transparent 62%),
-        radial-gradient(460px 340px at 6% 34%,rgba(124,92,255,.2),transparent 62%),
-        radial-gradient(420px 300px at 92% 68%,rgba(56,130,246,.14),transparent 62%),
-        radial-gradient(1.6px 1.6px at 18% 12%,rgba(255,255,255,.75),transparent 60%),
-        radial-gradient(1.3px 1.3px at 78% 22%,rgba(255,255,255,.6),transparent 60%),
-        radial-gradient(1.5px 1.5px at 34% 46%,rgba(255,255,255,.55),transparent 60%),
-        radial-gradient(1.3px 1.3px at 64% 58%,rgba(255,255,255,.65),transparent 60%),
-        radial-gradient(1.6px 1.6px at 24% 78%,rgba(255,255,255,.6),transparent 60%),
-        radial-gradient(1.3px 1.3px at 84% 88%,rgba(255,255,255,.55),transparent 60%)}
-    .stories .section-head{margin-bottom:16px}
-    .story-grid{display:block;position:relative}
+
     /* compact sticky phone bar */
-    .story-phone-wrap{position:sticky;top:76px;z-index:6;height:auto;min-height:0;
-      flex-direction:row;justify-content:center;align-items:center;gap:16px;
-      padding:12px 14px;margin-bottom:18px;border-radius:28px;
-      background:linear-gradient(165deg,rgba(29,20,64,.92),rgba(13,11,36,.88));
-      border:1px solid rgba(255,255,255,.12);
-      box-shadow:0 22px 48px rgba(0,0,0,.45),0 0 44px var(--a-glow,transparent),inset 0 1px 0 rgba(255,255,255,.14);
-      backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
-      transition:box-shadow .6s var(--ease)}
-    .story-phone{width:min(124px,32vw);border-radius:30px;padding:6px;flex:0 0 auto}
-    .story-phone .screen{border-radius:25px}
-    .ring-story{width:230px;height:230px;top:50%;left:26%}
-    .story-phone-label{flex-direction:column;align-items:flex-start;gap:8px;text-align:left}
-    .story-phone-label img{width:40px;height:40px;border-radius:12px}
-    .story-phone-label b{font-size:1.08rem}
-    .story-phone-label small{font-size:.86rem;line-height:1.45}
-    .story-dots{display:flex;gap:6px;margin-top:2px}
-    .story-dots i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.22);
-      transition:all .45s var(--spring)}
-    .story-dots i.on{width:22px;background:linear-gradient(90deg,var(--a1,#7c5cff),var(--a3,#fb7185));
-      box-shadow:0 0 12px var(--a-glow,transparent)}
+
     /* timeline + compact glass article cards */
-    .story-list{position:relative;padding-left:24px;display:grid;gap:16px}
-    .story-list::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;border-radius:2px;
-      background:linear-gradient(180deg,rgba(124,92,255,.65),rgba(251,113,133,.5),rgba(56,130,246,.55),rgba(251,146,60,.55));
-      opacity:.55}
-    .story{min-height:0;justify-content:flex-start;padding:20px 20px 22px;opacity:.68;position:relative;
-      display:grid;grid-template-columns:56px 1fr;column-gap:14px;align-items:center;
-      border-radius:26px;border:1px solid var(--a-soft,rgba(255,255,255,.12));
-      background:radial-gradient(340px 200px at 88% -10%,var(--a-soft,transparent),transparent 64%),
-        linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.03));
-      box-shadow:0 16px 38px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.1);
-      transition:opacity .5s var(--ease),box-shadow .5s var(--ease),border-color .5s var(--ease)}
-    .story::before{content:"";position:absolute;left:-23px;top:34px;width:12px;height:12px;border-radius:50%;
-      background:var(--a3,#c4b5fd);border:2px solid #171233;box-shadow:0 0 0 2px var(--a-soft,transparent);
-      transition:all .45s var(--spring)}
-    .story.active{opacity:1;border-color:var(--a-glow,rgba(255,255,255,.2));
-      box-shadow:0 20px 46px rgba(0,0,0,.4),0 0 36px var(--a-glow,transparent),inset 0 1px 0 rgba(255,255,255,.14)}
-    .story.active::before{transform:scale(1.45);box-shadow:0 0 16px var(--a-glow,transparent)}
-    .story-icon{width:56px;height:56px;border-radius:17px;grid-row:1}
-    .story h3{font-size:1.42rem;margin:0;grid-row:1}
-    .story p{grid-column:1/-1;font-size:1.02rem;line-height:1.65;margin-top:14px}
-    .story-feats{grid-column:1/-1;margin:14px 0 2px;gap:8px}
-    .story-feats li{font-size:.99rem}
-    .story-dl{grid-column:1/-1;width:100%;justify-content:center;min-height:52px;margin-top:18px;font-size:1.02rem}
+
     /* টিউশন লেজার card keeps khata paper on mobile too */
-    .story[data-story="5"]{background:radial-gradient(340px 200px at 88% -10%,rgba(192,69,62,.12),transparent 64%),
-        linear-gradient(165deg,#fffaf0,#f7ecd2);border-color:#e8d5ae;
-      box-shadow:inset 6px 0 0 #c0453e,0 16px 38px rgba(0,0,0,.32)}
-    .story[data-story="5"] h3{color:#3a2c22}
-    .story[data-story="5"] p{color:#6b5744}
-    .story[data-story="5"] .story-feats li{color:#4a382a}
-    .story[data-story="7"]{background:radial-gradient(340px 200px at 88% -10%,rgba(251,146,60,.18),transparent 64%),
-        linear-gradient(165deg,#211713,#14100d)}
+
   }
   @media (max-width:560px){
     /* tighten other sections so nothing feels empty on a phone */
@@ -1254,8 +1096,8 @@
     .closing{padding:18px 0 44px}
     .closing-box{padding:36px 20px}
     footer{padding:34px 0 40px}
-    .story-phone-wrap{top:72px;padding:10px 12px;gap:13px}
-    .story-phone{width:min(116px,31vw)}
+    
+    
   }
 
   /* ===== v9: phone view — no black pill over the app, bigger real phone =====
@@ -1289,9 +1131,7 @@
   .phone-zone .phone{width:min(312px,72vw)}
   .ring-light{top:336px;width:540px;height:540px}
   .hero{padding:108px 0 40px}
-  /* story phone bigger on desktop */
-  .story-phone{width:min(290px,74vw)}
-  .story-phone-wrap{gap:14px}
+
   /* detail sheet image gets the same phone frame, nothing over it */
   .sheet-shot{padding:7px;border-radius:36px;aspect-ratio:9/18.4;
     background:linear-gradient(155deg,#5a5484,#1a1638 30%,#0b0920 58%,#38325e 85%,#12102a);
@@ -1303,9 +1143,7 @@
     .hero{padding:104px 0 44px}
     .hero-grid{gap:36px}
     .ring-light{top:300px;width:470px;height:470px}
-    /* mobile sticky story phone slightly larger, bar still leaves cards visible */
-    .story-phone{width:min(136px,35vw);border-radius:36px;padding:6px}
-    .story-phone .screen{border-radius:30px}
+
   }
   @media (max-width:640px){
     .sheet-shot{width:min(232px,62vw)}
@@ -1315,8 +1153,8 @@
     .phone-zone .phone{width:min(300px,72vw);border-radius:44px;padding:7px}
     .phone-zone .screen{border-radius:37px}
     .ring-light{top:272px;width:420px;height:420px}
-    .story-phone{width:min(128px,34vw)}
-    .story-phone-wrap{padding:10px 12px}
+    
+    
   }
 
   /* ===== v10: mobile hero — Omar's 19:24 phone screenshot =====
@@ -1375,14 +1213,10 @@
     .hero p.lead{font-size:1rem}
     .hero-actions{margin-top:22px;gap:10px}
     .phone-zone .phone{width:min(280px,66vw)}
-    .story-phone-wrap{top:74px}
+    
   }
 
-  /* ===== v11: screenshot galleries + কেন বানানো beautified =====
-     Several real screenshots per app in hero/story/sheet phones:
-     auto-advance crossfade, app-colour dots, tap sides / swipe.
-     Story: chapter numbers ০১–০৮, version chips, ambient colour morph,
-     clickable progress dots, glass cards on desktop too. */
+  
   .gal-dots{display:flex;gap:6px;justify-content:center;align-items:center;min-height:8px}
   .gal-dots i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.25);
     transition:all .45s var(--spring)}
@@ -1403,75 +1237,96 @@
   .sheet-shot img.icon-only.on{position:relative}
   @media (prefers-reduced-motion:reduce){.gal-dots i{transition:none}.sheet-shot img{transition:none}}
 
-  /* story ambient colour morph */
-  .stories{position:relative}
-  .story-ambient{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity 1.1s var(--ease)}
-  .story-ambient.on{opacity:1}
-  .stories .wrap{position:relative;z-index:1}
-  .stories .section-head h2{font-size:clamp(2.1rem,5vw,3.2rem)}
-  .stories .section-head .kicker{letter-spacing:.14em}
-  .story-num{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;font-weight:800;
-    font-size:clamp(2.6rem,5vw,3.6rem);line-height:1;color:transparent;
-    -webkit-text-stroke:1.5px var(--a3,#c4b5fd);opacity:.55}
-  .story-ver{display:inline-flex;align-items:center;gap:6px;margin-top:20px;padding:6px 14px;
-    border-radius:99px;font-size:.86rem;font-weight:700;color:var(--a-cat,#c4b5fd);
-    background:var(--a-soft,rgba(255,255,255,.08));border:1px solid var(--a-soft,rgba(255,255,255,.14))}
-  .story[data-story="5"] .story-ver{color:#a63a34;background:rgba(192,69,62,.1);border-color:rgba(192,69,62,.25)}
-  .story-feats li::before{content:"✓";width:20px;height:20px;flex:0 0 20px;border-radius:50%;
-    display:grid;place-items:center;font-size:.72rem;font-weight:800;
-    color:var(--btn-text,#fff);background:linear-gradient(140deg,var(--a1),var(--a2))}
-  .story[data-story="5"] .story-feats li::before{color:#fff;background:linear-gradient(140deg,#c0453e,#8f2f29)}
-  .story .story-dl{min-height:52px;padding:13px 26px}
   /* clickable progress dots, desktop + mobile */
-  .story-dots{display:flex;gap:6px;margin-top:4px}
-  .story-dots button{width:22px;height:22px;border:0;background:transparent;cursor:pointer;
-    display:grid;place-items:center;padding:0;-webkit-tap-highlight-color:transparent}
-  .story-dots button i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.25);
-    transition:all .45s var(--spring);display:block}
-  .story-dots button.on i{width:22px;background:linear-gradient(90deg,var(--a1,#7c5cff),var(--a3,#fb7185));
-    box-shadow:0 0 12px var(--a-glow,transparent)}
-  .story-dots button:focus-visible{outline:2px solid var(--a3,#fb7185);outline-offset:2px;border-radius:8px}
-  .story-shot-dots{justify-content:flex-start;margin-top:2px}
-  .story{scroll-margin-top:120px}
-  /* desktop story cards: glass, chapter feel, staggered entrance */
-  @media (min-width:981px){
-    .story{min-height:68vh;padding:38px 40px;margin:26px 0;border-radius:32px;position:relative;
-      border:1px solid var(--a-soft,rgba(255,255,255,.12));
-      background:radial-gradient(420px 240px at 92% -8%,var(--a-soft,transparent),transparent 64%),
-        linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.028));
-      box-shadow:0 24px 54px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.1);
-      transition:opacity .55s var(--ease),box-shadow .55s var(--ease),border-color .55s var(--ease)}
-    .story.active{border-color:var(--a-glow,rgba(255,255,255,.2));
-      box-shadow:0 28px 62px rgba(0,0,0,.42),0 0 44px var(--a-glow,transparent),inset 0 1px 0 rgba(255,255,255,.14)}
-    .story-num{position:absolute;top:26px;right:34px}
-    .story[data-story="5"]{background:radial-gradient(420px 240px at 92% -8%,rgba(192,69,62,.12),transparent 64%),
-        linear-gradient(165deg,#fffaf0,#f7ecd2);border-color:#e8d5ae;
-      box-shadow:inset 6px 0 0 #c0453e,0 24px 54px rgba(0,0,0,.34)}
-    .story[data-story="5"] h3{color:#3a2c22}.story[data-story="5"] p{color:#6b5744}
-    .story[data-story="5"] .story-feats li{color:#4a382a}
-    .story[data-story="7"]{background:radial-gradient(420px 240px at 92% -8%,rgba(251,146,60,.18),transparent 64%),
-        linear-gradient(165deg,#211713,#14100d)}
-    .story .story-icon,.story h3,.story p,.story-feats,.story-ver,.story-dl{
-      opacity:.35;transform:translateY(14px);transition:opacity .6s var(--ease),transform .7s var(--spring)}
-    .story.active .story-icon,.story.active h3,.story.active p,.story.active .story-feats,
-    .story.active .story-ver,.story.active .story-dl{opacity:1;transform:none}
-    .story.active h3{transition-delay:.06s}.story.active p{transition-delay:.12s}
-    .story.active .story-feats{transition-delay:.18s}.story.active .story-ver{transition-delay:.24s}
-    .story.active .story-dl{transition-delay:.3s}
-  }
+
+  /* ===== v12: compact hero, EMBERFALL fills frame, short কেন বানানো =====
+     Omar 19:38: all apps together hid the phone; story section disliked,
+     one nice screenshot there is enough. */
+  header{inset:10px 0 auto}
+  .nav-bar{background:rgba(15,12,38,.95);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+    box-shadow:0 14px 34px rgba(5,4,20,.5),inset 0 1px 0 rgba(255,255,255,.1)}
+  section[id]{scroll-margin-top:86px}
+  /* landscape game shots fill the portrait frame — no empty box */
+  .shot.wide{object-fit:cover;object-position:center}
+  .sheet-shot img.wide{object-fit:cover;object-position:center;background:none}
+  /* desktop: phone + caption + tiles fit the viewport height */
+  .hero{padding:88px 0 30px}
+  .phone-zone{gap:10px}
+  .phone-zone .phone{width:min(252px,25svh)}
+  .ring-light{top:210px;width:440px;height:440px}
+  .screen-body{width:min(470px,100%);padding:10px 14px;gap:12px}
+  .screen-body .phone-icon{width:44px;height:44px;flex-basis:44px;border-radius:13px}
+  .screen-body .phone-name{font-size:1.12rem}
+  .screen-body .phone-dl{min-height:46px;padding:10px 18px}
+  .app-picker{gap:8px}
+  .pick{min-height:74px;padding:8px 2px 7px;gap:5px}
+  .pick .pick-icon{width:38px;height:38px}
+  .picker-caption{margin:0;padding:2px 8px 10px;line-height:1.6}
+  .marquee{padding:18px 0 20px}
+  .mq-item{line-height:1.6;padding-block:3px;align-items:center}
+  /* কেন বানানো — short and beautiful */
+  .why{position:relative;overflow:clip;color:#f4f1ff;margin:14px 12px 0;border-radius:34px;
+    padding:72px 0 64px;background:radial-gradient(900px 460px at 12% 0%,rgba(124,92,255,.34),transparent 60%),
+    radial-gradient(760px 420px at 88% 100%,rgba(251,113,133,.2),transparent 62%),
+    linear-gradient(168deg,#171233,#0d0b24 70%)}
+  .why .section-head h2{color:#fff;font-size:clamp(2.1rem,5vw,3.1rem)}
+  .why .kicker{color:#c4b5fd}
+  .why .section-head p{color:rgba(244,241,255,.78);max-width:36em}
+  .why-reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:34px 0 40px}
+  .why-card{padding:26px 24px;border-radius:26px;border:1px solid rgba(196,181,253,.18);
+    background:linear-gradient(165deg,rgba(255,255,255,.08),rgba(255,255,255,.03));
+    box-shadow:0 22px 48px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.1)}
+  .why-ico{display:grid;place-items:center;width:54px;height:54px;border-radius:17px;color:#fff;
+    background:linear-gradient(140deg,#7c5cff,#fb7185);box-shadow:0 14px 30px rgba(251,113,133,.35)}
+  .why-card:nth-child(2) .why-ico{background:linear-gradient(140deg,#0f766e,#2dd4bf);box-shadow:0 14px 30px rgba(45,212,191,.3)}
+  .why-card:nth-child(3) .why-ico{background:linear-gradient(140deg,#1d4ed8,#60a5fa);box-shadow:0 14px 30px rgba(96,165,250,.32)}
+  .why-ico svg{width:28px;height:28px}
+  .why-card h3{margin:16px 0 8px;font-size:1.22rem;color:#fff;line-height:1.35}
+  .why-card p{margin:0;color:rgba(244,241,255,.78);line-height:1.65}
+  .why-strip{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
+  .why-app{display:grid;gap:9px;justify-items:center;padding:12px 8px 13px;border-radius:22px;cursor:pointer;
+    border:1px solid rgba(255,255,255,.1);color:#f4f1ff;font:inherit;
+    background:linear-gradient(170deg,var(--a-soft,rgba(255,255,255,.06)),rgba(255,255,255,.025));
+    transition:transform .3s var(--spring),border-color .3s,box-shadow .3s;-webkit-tap-highlight-color:transparent}
+  .why-app:hover,.why-app:focus-visible{transform:translateY(-5px);border-color:var(--a-glow);
+    box-shadow:0 20px 40px rgba(0,0,0,.4),0 0 30px var(--a-glow)}
+  .why-shot{display:block;width:100%;max-width:104px;aspect-ratio:9/15;border-radius:16px;overflow:hidden;
+    background:linear-gradient(165deg,var(--a1),var(--a2));box-shadow:0 14px 30px rgba(0,0,0,.45),
+    inset 0 0 0 1px rgba(255,255,255,.16)}
+  .why-shot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+  .why-app[data-why-app="7"] .why-shot img{object-position:center}
+  .why-app b{font-size:.82rem;line-height:1.3;text-align:center;min-height:2.6em;
+    display:flex;align-items:flex-start;justify-content:center}
   @media (max-width:980px){
-    .story{scroll-margin-top:360px}
-    .story-num{grid-column:1/-1;grid-row:1;font-size:1.7rem;margin-bottom:2px}
-    .story .story-icon,.story h3{grid-row:2}
-    .story-ver{grid-column:1/-1;justify-self:start;margin-top:16px}
-    .story .story-dl{margin-top:14px}
-    .story-shot-dots{justify-content:flex-start}
-    .stories .section-head h2{font-size:2rem}
+    .hero{padding:84px 0 30px}
+    .hero-grid{gap:24px}
+    /* phone + caption + 8 tiles together in about one screen */
+    .phone-zone{gap:8px}
+    .phone-zone .phone{width:min(196px,21.5svh,52vw);border-radius:36px;padding:6px}
+    .phone-zone .screen{border-radius:30px}
+    .ring-light{top:150px;width:340px;height:340px}
+    .gal-dots{min-height:7px}
+    .screen-body{flex-wrap:nowrap;padding:9px 11px;gap:10px;border-radius:18px}
+    .screen-body .phone-icon{width:40px;height:40px;flex-basis:40px;border-radius:12px}
+    .phone-caption-text{flex:1 1 0;min-width:0}
+    .screen-body .phone-cat{font-size:.7rem}
+    .screen-body .phone-name{font-size:1.02rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .screen-body .phone-meta{font-size:.76rem}
+    .screen-body .phone-dl{flex:0 0 auto;width:auto;margin:0;min-height:46px;padding:10px 14px;font-size:.92rem}
+    .app-picker{gap:7px}
+    .pick{min-height:66px;padding:7px 2px 6px;gap:4px;border-radius:15px}
+    .pick .pick-icon{width:32px;height:32px;border-radius:10px}
+    .pick small{font-size:.62rem;min-height:2.5em}
+    .picker-caption{font-size:.9rem;padding-bottom:12px}
+    .why{margin:10px 8px 0;padding:52px 0 46px;border-radius:30px}
+    .why-reasons{grid-template-columns:1fr;gap:12px;margin:26px 0 30px}
+    .why-card{padding:20px}
+    .why-strip{display:flex;overflow-x:auto;gap:10px;padding:4px 2px 14px;scroll-snap-type:x mandatory;
+      -webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .why-strip::-webkit-scrollbar{display:none}
+    .why-app{flex:0 0 104px;scroll-snap-align:start}
   }
-  @media (prefers-reduced-motion:reduce){
-    .story .story-icon,.story h3,.story p,.story-feats,.story-ver,.story-dl{transition:none;transform:none;opacity:1}
-    .story-ambient{transition:none}
-  }
+  @media (prefers-reduced-motion:reduce){.why-app{transition:none}.why-app:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -1540,9 +1395,9 @@
           <div class="gal-dots" id="heroDots" aria-hidden="true"></div>
           <div class="screen-body" id="screenBody">
               <span class="phone-icon" id="phoneIcon" aria-hidden="true"></span>
-              <p class="phone-cat" id="phoneCat"></p>
+              <div class="phone-caption-text"><p class="phone-cat" id="phoneCat"></p>
               <p class="phone-name" id="phoneName"></p>
-              <p class="phone-meta" id="phoneMeta"></p>
+              <p class="phone-meta" id="phoneMeta"></p></div>
               <a class="phone-dl" id="phoneDl" href="https://apkpure.com/p/com.anik.quranreader" target="_blank" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
                 <span id="phoneDlText" data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
@@ -1595,89 +1450,19 @@
 
 
   <!-- Stories -->
-  <section class="stories" aria-labelledby="stories-title">
-    <div class="story-ambient on" id="storyAmbA" aria-hidden="true"></div><div class="story-ambient" id="storyAmbB" aria-hidden="true"></div>
+  <section class="why" id="why" aria-labelledby="why-title">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="kicker" data-bn="প্রতিটা অ্যাপের গল্প" data-en="The story of each app">প্রতিটা অ্যাপের গল্প</span>
-        <h2 id="stories-title" data-bn="কেন বানানো?" data-en="Why were they made?">কেন বানানো?</h2>
-        <p data-bn="প্রতিটা অ্যাপের পেছনে একটা করে প্রয়োজন আছে। স্ক্রল করুন, একে একে দেখুন।" data-en="Behind every app there is a real need. Scroll and see them one by one.">প্রতিটা অ্যাপের পেছনে একটা করে প্রয়োজন আছে। স্ক্রল করুন, একে একে দেখুন।</p>
+        <span class="kicker" data-bn="ভালোবাসা দিয়ে বানানো" data-en="Made with love">ভালোবাসা দিয়ে বানানো</span>
+        <h2 id="why-title" data-bn="কেন বানানো?" data-en="Why were they made?">কেন বানানো?</h2>
+        <p data-bn="প্রতিটা অ্যাপ শুরু হয়েছে নিজের ঘরের একটা প্রয়োজন থেকে — তারপর মনে হয়েছে, এই সুবিধা সবার ঘরেই পৌঁছাক।" data-en="Every app began with a need at home — then came the wish that the same help reach every home.">প্রতিটা অ্যাপ শুরু হয়েছে নিজের ঘরের একটা প্রয়োজন থেকে — তারপর মনে হয়েছে, এই সুবিধা সবার ঘরেই পৌঁছাক।</p>
       </div>
-      <div class="story-grid">
-        <div class="story-phone-wrap">
-          <div class="ring-light ring-story"></div>
-          <div class="phone story-phone">
-            <div class="screen">
-              <div class="screen-bg on" id="storyBg"></div>
-              <img loading="lazy" decoding="async" class="shot contain on" id="storyShotA" alt="" src="data:image/webp;base64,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">
-              <img loading="lazy" decoding="async" class="shot" id="storyShotB" alt="">
-              </div>
-            <div class="phone-glow" id="storyGlow"></div>
-          </div>
-          <div class="story-phone-label">
-                <img loading="lazy" decoding="async" id="storyPhoneIcon" alt="" width="144" height="144" src="data:image/webp;base64,UklGRvAJAABXRUJQVlA4IOQJAACwLgCdASqQAJAAPlEkjkWjoiESmnWkOAUEsZOAs0n5HUgXbIjMK9aKdx90fi5L6FPFA6UfmA/aX9jPe59GX+f9QD/C/7HrLvQA87L1Zv299HnVH+vXWM5WT2qzi33a+7+xfsp3hv8r/yW9Zcd/qv+n4yO2v9Xe+noAfoP1Xf5T/zf5Dzg/lv+W/9vuCfzD+u/9f+/+0d68f2T9kT9a//QUKzkocpDVWNdrDjV5n0vtqQFMdZXwRyR6977+LD66OcIpgl5lL9nAMz+xQ39bw5t5ImNW23J1XeTu0Dbpowvf+hZGpoYPLirdwO0GfghNcSjR0yora8o0gIIyfJ0yH9kbh9pXBN8pxewSrzdQEj0GuPehGCuCvhmROeU9CSuLEOf892ZEtv//OJN3jZ598MXhREQ0RSiw1BsOXDCHhRLJC0YvIeErkOO/uciLG8Rax7Rd43YWPh0h2m0SO4StZebxUAcrLec6VNMik+Qu62GboGviXdI8TB82KZr/pqnAAP77QHTQIe2wB2VQJZYvP/0f/FO/qd/U7jnlNkklsk7ABtwQvQx11M/+xYDmWYpK8Gqsm2vfbx0Ap7anfsZyUwQAU8KFLDGDBv/RL/OAPhVnd727mh6J8BJ8vqbla2c8KBZi85DnspAh+g7DoMDjJumvq02iYxh0Dc/cMSIR6H5gvcABewWiybt6H9T/XyXgfDH4CD8TuXUXJVvC27gSbwaiaC2IuhkBZw8/I7doun+/iOI7fi4pslv5Y0J6OaXjS0QXjQ1uRDOuQW0X6wmf3JsSjAVYxoLLwPXpg7KWQW9CpCUgiRgUEq7C6vyVBUENlLA0pIV2rLxITEBf8aN280qyXFz/PaUefskbvbxR07COL4ToY0ho4BnwhAIVczF9Drrj7SZcYZjrW4J0GmSq9LjqyiJlNZUyM4340Ghq3Bzsctlo6zMYqvru5BAmf6M0Bsft1K+TzsB8Gg4SJpQidv4chBl56g9nAuW3bZYVXiw1ryJHG5SB+o3T2QL4fhHQcbg2w9GvxsvkpuBzxeycbVNn+GubHpN/5NocTKw/mhUqJGbMVpd+1wL1LTj/ZpWtgefJGN61AOqQUebfwICmfvTNvQ+assqzej9O+oYVO55mZJLWVrgUFKj/fYJWqkY7LCIUSSujXQ1v2jvHNXomzy1wlfi6uu3NYdUA7VKpM87PMKwJA17pUzi4I63s9/5U0VrHdjIIF5VFjM1JsYmwm9Jy2hVfzcbx7/a4B1qr5Bo40oRtij3UeVp4c+H4DCXpn8yjpDtAD/w8FMntn2V5KRIoOSoeNSOM7uxU6dCSwqtVYYth8YcIkhNLdjNcf61NuA7KwyXW+MXgev3p/Ov+n2R67xCbZAGjR+01e2u2zutu4Zdp9jNt7fulxq3bNPd5ll+xSlWzPRqQnCDr4GHwa/fYIggrHOwVpQ8YlctJBJOqegRvU6LdYTrVc7l4ouc3G5z6/niHcie4kGni8XP5qxP4es70wAs1m7lhGxLvXfk//8mTE/lXgay8ZDelbmA4QGNmBISZnXLEmO+okpLFuVxqo4FL+HlyinK3itaFmZVMiVWBXLRwlf1T/2Augz4YCscSBMSd8rfJiy5NsP+rh4R5cSi1FgxPrwQP1In75BqZcGHRo3u7eCZ/8uCqanYpwKnsA5CcKxClA1beeCjL7/co9vRNvmFnt6lHTTUfoYoEU3uZZyi2a4YfAhW8htbDlWQ9S9pPxH74LfaSiXREclrCRiZA4JL3ltq19DhtgkzmdfVdz+6F/dYV8xydTDtGFvAWt2mlMDSUfGdvUznK+gktVhILM7mcL0uG95BfmhlP9HWLt5hely4ifUScicTpkNOW7MfR1iZGwtMsCqiLX7DJhtJ/3AABGVt+Dj+t7K2HUAm5t+tcBT4FUTzbTX/5fSfX3LSQL41aeqnMNIldiNWb+IXmu9LyBo/2nrjTx9vp5FnCBMRqgMlSNuyAyLvlAoh9uU+Dw6/157RsN+YkT28WnO1Pwx9ugi+0ko4bOy8p5mX4Evbfd8wV0d/GPGAcIUkW5cEtdK8cBkRPM5bpEUr+IciMTx2sFk6NFQ4toeEOsbCtzGalBLCWu3J/oKPXmJfZDx+q9SbCAYA+BFAdRavQYV/cqm4Hk/95b6hOv/1TFSlZBCPKxWxzdrs0iTAd4BMu0wKYr4Rr+YVF91K+ZdYiW+Mg/z1KkJKbt5GVeTcA0JrJfrJKYdd9pkYcQGtnbYnpNtENWntkMwgWHeOCR9o796tOIGxehaniMMfkeWIma4yQyNsRLlT10+5GQxR9xmiaTMtsY5vMBq5b2EcRCuH0cfi64CvaJMbgPJ1ex+T6rrX2mqcP+VwCGDjwTI6T1LZY0zkERiGQN9JQ6m2ZkDOrehUV9kV898niJ0dGKbrkjLQZCBVrwC7XPRnQt+PqtbX0KhPw0rhxkhdQa9mBEVMaot4cu2b4kBdTk4UeY70UtyN5gr/juVLM71MgwzEGpXq5QblCMn6DZxC8S6nFkmZGv/YOxMpZllHyuLrqdBVKLXRFgbQdabvinexXmUZ93XRwv3o9fCxVNZqGrOTcOQ97H9oFi/aKnPr8wC2djCq7m8jNEu/38U8jJPYx5x3HMI2PMnn1AL/SA04OWlkxSVAA5jjWLhaC4TLB3YM0in/eDu3whu8hhh/xVWo2cPeDs/6iG6Noym91Xzljjvfx1HJjQKU0TRJqMx0MpDPYBC9TEnp+iSrpRV+ZE/JYAlEdsq95HMoEW+CxftWIRbrrPZr0qQb2n7Lpl494ErleV5PTJQbX1PUpzEADZk7Z7eGTn4v31oSAWS97mjeHuqFo48O8SgMRaEH5d8H0AQqB5//NpH0pmVFYH3vqP/NV2sJWHM7uiFGMyorA+99R42xX8VjLgFKOqPrAKEPeFj7+UZfhMucDqthozZVsl5B26bPCn74H4pZ2krBsDjBPmVGRZOgTgQ7bI18HC3h6+zRe8D/ci2EZulTV/oyWYAbopxLxa+ZKc+uDOebB/5pBZCasa5lBkriTJrJRoX8D4vCsPUxQXq8NYxDSIVkNWYz47Qq3oZk599qSxDYSYUa3fFtKCTgnMZ+m1zUHiLmi0zXNmvZPfw3ShL5YgPfMzFX9o8Na/EXkKiajFQYh5W7XBhBErjBE+frYbDioavLROsaeVG95OqpkINpletmyDOiYxR9oT0UbowWjBx/1CLSqigwOluLnp1I0N5nr4dYjwc/NK3Yfrb8NWjtp2go5NAJVTrZgPfW+wGtQTk8T9Rg3cj2LMZHrNHPBnDUTjqSn6rFFKCXAoh+u+iPqk1HBhr/KVqFvB5DKLGh2pUO/0vxx/omaEDcy1XKAGIrNhP7YsU+TmhjZYGJcAAA=">
-                <div><b id="storyPhoneName">Nurul Quran</b><small id="storyPhoneMeta"></small><span class="story-dots" id="storyDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="gal-dots story-shot-dots" id="storyShotDots" aria-hidden="true"></span></div>
-          </div>
-        </div>
-        <div class="story-list">
-        <article class="story" data-story="0" style="--a1:#0b6e4f;--a2:#06402e;--a3:#d4af5a;--a-glow:rgba(52,199,141,.45);--btn-text:#ffffff;--a-cat:#7ee2b8;--a-soft:rgba(52,199,141,.14)"><span class="story-num" data-bn="০১" data-en="01">০১</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="Nurul Quran" data-en="Nurul Quran">Nurul Quran</h3>
-          <p data-bn="যে কিতাব প্রতিদিন পড়া হয়, সেটা যেন হাতের কাছেই থাকে — ইন্টারনেট ছাড়াই, হাফেজি মুসহাফের পাতায় পাতায়।" data-en="The Book read every day should always be close at hand — offline, page by page in the Hafezi mushaf.">যে কিতাব প্রতিদিন পড়া হয়, সেটা যেন হাতের কাছেই থাকে — ইন্টারনেট ছাড়াই, হাফেজি মুসহাফের পাতায় পাতায়।</p>
-          <ul class="story-feats"><li><span data-bn="১৫ লাইনের হাফেজি মুসহাফ" data-en="15-line Hafezi mushaf">১৫ লাইনের হাফেজি মুসহাফ</span></li><li><span data-bn="দোয়া ও সবক শেখা" data-en="Duas and sabaq learning">দোয়া ও সবক শেখা</span></li><li><span data-bn="নামাজের হিসাব ও জামাতের স্মরণ" data-en="Prayer tracking and jamaat reminder">নামাজের হিসাব ও জামাতের স্মরণ</span></li></ul>
-          <span class="story-ver" data-bn="APKPure থেকে ডাউনলোড" data-en="Via APKPure">APKPure থেকে ডাউনলোড</span><a class="btn btn-gold story-dl" href="https://apkpure.com/p/com.anik.quranreader" target="_blank" rel="noopener"><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="1" style="--a1:#1d4ed8;--a2:#172554;--a3:#60a5fa;--a-glow:rgba(96,165,250,.45);--btn-text:#ffffff;--a-cat:#93c5fd;--a-soft:rgba(96,165,250,.14)"><span class="story-num" data-bn="০২" data-en="02">০২</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="Nur Guardian" data-en="Nur Guardian">Nur Guardian</h3>
-          <p data-bn="সন্তানের ফোনে নজরদারি নয়, পাশে থাকা — সবকিছু খোলামেলা, লুকোচুরি ছাড়া।" data-en="Not spying on your child's phone, but standing beside them — everything open, nothing hidden.">সন্তানের ফোনে নজরদারি নয়, পাশে থাকা — সবকিছু খোলামেলা, লুকোচুরি ছাড়া।</p>
-          <ul class="story-feats"><li><span data-bn="সবকিছু খোলামেলা, লুকানো নয়" data-en="Everything open, nothing hidden">সবকিছু খোলামেলা, লুকানো নয়</span></li><li><span data-bn="মা-বাবা ও সন্তানের জন্য" data-en="For parents and children">মা-বাবা ও সন্তানের জন্য</span></li><li><span data-bn="স্বচ্ছ পারিবারিক নিরাপত্তা" data-en="Transparent family safety">স্বচ্ছ পারিবারিক নিরাপত্তা</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.১.৩" data-en="Version 1.1.3">সংস্করণ ১.১.৩</span><a class="btn btn-gold story-dl" href="downloads/NurGuardian-1.1.3.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="2" style="--a1:#7c3aed;--a2:#4c1d95;--a3:#c4b5fd;--a-glow:rgba(167,139,250,.45);--btn-text:#ffffff;--a-cat:#c4b5fd;--a-soft:rgba(167,139,250,.15)"><span class="story-num" data-bn="০৩" data-en="03">০৩</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,UklGRggGAABXRUJQVlA4IPwFAABwIACdASqQAJAAPlEmkUWjoiGS+zSsOAUEsbdvwCk/s6zqZ964zWsvNnH8+7H3AP0y6fvmG/aDyQPd16AH9c6jj0AOlJ/bb0qrxP/S17FbvLI0pWLzz98/n0FwKvQi/bEjSLO0SkiLbFZyMsyBa9A/gFkGHmQXDyQcVysMYAtD+zCxEFzUkH31cCLzM3IWQKvnBPA3NtfYG7Vkm+Ah4Hvde8HzRrp8P3TfiqapVMo7zYiqHooIZsTWgymXl8OOoTgp8y3Ojvu5Kwkn0CsKUyycJnz73WLPSKBsZcvZ65NR6Hc6Nvb6Lj/D5juUPIOkvQvYl2dn6wIN86tu5RdrI6cmnuSHS1R18XxcHf5AAP75Ue4Tf/xSv++7/k86qNXQH+KkfGgjAktiqfwB+0JZt/Kz8aLTnY7Wzzryc19WrUuIu6MFF+leQ/ioOORRrDyTSioEd+HVPShLGo7kf8069eMJ2t7dnrEkiF983V4i6ihtuKr3+n+sw/+XZLd6/Q5fPtV0XjK1FywD+576YK+2T9fPFTp7IEVr8NCjTE7SxMsM9rhldjzgbGbZYnGYzsZ9EXM5CAF7Q51dBxo9fUWvxt8hz7/Ca6uZKCSxzLi/7hHa/zslMfQGXe/Zc7NGgbJA+Nav0/3T0Q0qj74VSEZpgQyQ+1JTWqTAneBncpSAfjBz/qr/1MGy621KY4+F6P3KtLfP0DUvSnCC+V/xjGa8zflm6Yg7JfSZKEgFMWoGMii3Nd6txl7RZaFHer+0a45B/jnGPIRaGypar+V2+Yg5IX5e7rXPHYvz5AokMUGBxhPOQNY184yFjN0rzkqdVntIM+B6D3/xDsnM/f2qNYL/I75O/Lf/8jpjxgxlY3Ouj+A3L+3xyCEd5rMvtbLZnzwvg/wHwP5gBGyVbXFwV2jBwvIhasscfHVcAG9hiThr+uP+u9DnSbnpQB6m1LN+TD0/VhBQgZgLlOhkmsh+FKBIsvcB2/09ae+qcxbHl83xLvkxN2Q6HDjnU/lj2f1HVQH3JuWZfipRWpNxIPW9mpu4Joucypmxe3C6kc3kfVKPLgWz04uCH0/K/2mjP1Cl3DfD52JIb52UNSfpFoj4FXVoTKpYKsAp3rONL9ADFJqK5JKAVwGLb2FTKM7yikuLUrgmVtFdIWDIOqiKoi8GHj/4m/nP2mC3P9KjfttWPTrZMfV1XNqYaLlVyvrNUdO9qzVBR6X5WCrjpPFdpY7n8gLbRdT3jNwnHmONTOi/w/63jiERuEOVNSXf/MZk0gNK0TmTzIj8evTsYZ1OfncKIfJkCKDmN7pQDr1EaWd8lGvNhZZyg+ElbFWSYed+wnK5vcM7kfYnTnmrEj0YtPfVSih1Gx9Y3l+13G/6t07ISU/0l6N4oS1VXkV9om3GBc/CjO9lav8CqGp6XBNfhSOj51831zlqwOr7a2vQSjpIcc3K6uao9gmOSz2q6aDScXX4wNb9fOSuf/WqnE0YUzXT74hiYfZE+KfxFHcD/0jhNdexMqxnwiKba3Asm4oqKO2vsTQH2VEsSOaVJOQIHfsHyOCTwwCnpsyQX/CDWXRMwkD8tPE9K81mS3nxjCkZC3tHssQYyM4SpLzwarOQSc8sNc0PoIz3QP+X99qaqIy6xaY2YF3OepwbOHMMSoczXt/clAr0fUoCLJZ1axjkMU2q98JwpjWURLUL50pcU/0wnbcLnpsM/J3N/bAjTVej8UV5I0JfU7grgA9JrO9PutnvVXL4iXhp3WmiuH5rZ7nnZ/ks/JhZHh4RSe2EnCenHABT1d4rHzauqmJBQspxpmsvzJ4B2veVP3/rXvIfR0miB36wYVdRNjfk01+wRLglpLDJ0l4WVs6O8mCQ+vsyjiJIiKLgIUqhKHzDqubm1AWCT/iEClfYkCqyiHAfdUgoF299HlqzDTREoyeNckWjyRTtet+uAEQB8BsXo9+ba1U8Tyc9cSwv0P4BWANdsghiXsPSAUL6NV8wOlPRI3Jl2bD2IR3VoUrjy8SGsKSxqZ2XjtfuQHjhRWFpvCgDWTekWbAAAA==" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="Nur Assistant" data-en="Nur Assistant">Nur Assistant</h3>
-          <p data-bn="নামাজের সময় হলে মনে করিয়ে দেবে, মুখে বললেই কাজ করবে — বাংলায়, নিজের ভাষায়।" data-en="It reminds you when prayer time comes and works when you speak — in Bangla, your own language.">নামাজের সময় হলে মনে করিয়ে দেবে, মুখে বললেই কাজ করবে — বাংলায়, নিজের ভাষায়।</p>
-          <ul class="story-feats"><li><span data-bn="বাংলা কণ্ঠে কাজ" data-en="Works by Bangla voice">বাংলা কণ্ঠে কাজ</span></li><li><span data-bn="নামাজের সময়ের স্মরণ" data-en="Prayer-time reminders">নামাজের সময়ের স্মরণ</span></li><li><span data-bn="হোম, নামাজ, সেটিংস" data-en="Home, prayer, settings">হোম, নামাজ, সেটিংস</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.১.২" data-en="Version 1.1.2">সংস্করণ ১.১.২</span><a class="btn btn-gold story-dl" href="downloads/NurAssistant-1.1.2.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="3" style="--a1:#0f766e;--a2:#134e4a;--a3:#fb923c;--a-glow:rgba(45,212,191,.42);--btn-text:#ffffff;--a-cat:#5eead4;--a-soft:rgba(45,212,191,.13)"><span class="story-num" data-bn="০৪" data-en="04">০৪</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="BSc Tech Prep" data-en="BSc Tech Prep">BSc Tech Prep</h3>
-          <p data-bn="পরীক্ষার আগের দুশ্চিন্তা কমাতে — পড়া, অনুশীলন আর মডেল টেস্ট এক জায়গায়।" data-en="To ease the worry before exams — reading, practice and model tests in one place.">পরীক্ষার আগের দুশ্চিন্তা কমাতে — পড়া, অনুশীলন আর মডেল টেস্ট এক জায়গায়।</p>
-          <ul class="story-feats"><li><span data-bn="পড়া ও এমসিকিউ অনুশীলন" data-en="Reading and MCQ practice">পড়া ও এমসিকিউ অনুশীলন</span></li><li><span data-bn="সময় ধরে মডেল টেস্ট" data-en="Timed model tests">সময় ধরে মডেল টেস্ট</span></li><li><span data-bn="নিজের প্রশ্ন যোগ করা যায়" data-en="Add your own questions">নিজের প্রশ্ন যোগ করা যায়</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.০.৯" data-en="Version 1.0.9">সংস্করণ ১.০.৯</span><a class="btn btn-gold story-dl" href="downloads/BscTechPrep-1.0.9.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="4" style="--a1:#4f46e5;--a2:#312e81;--a3:#a5b4fc;--a-glow:rgba(129,140,248,.45);--btn-text:#ffffff;--a-cat:#a5b4fc;--a-soft:rgba(129,140,248,.15)"><span class="story-num" data-bn="০৫" data-en="05">০৫</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="BSc Notes" data-en="BSc Notes">BSc Notes</h3>
-          <p data-bn="প্রশ্নে ট্যাপ, চোখে উত্তর — পরীক্ষার খাতার মতো করে সাজানো নোট।" data-en="Tap a question, see the answer — notes arranged the way an exam script needs them.">প্রশ্নে ট্যাপ, চোখে উত্তর — পরীক্ষার খাতার মতো করে সাজানো নোট।</p>
-          <ul class="story-feats"><li><span data-bn="বিষয়ভিত্তিক প্রশ্ন ও উত্তর" data-en="Subject-wise questions and answers">বিষয়ভিত্তিক প্রশ্ন ও উত্তর</span></li><li><span data-bn="প্রশ্নে ট্যাপেই উত্তর" data-en="Tap a question, see the answer">প্রশ্নে ট্যাপেই উত্তর</span></li><li><span data-bn="পরীক্ষার খাতার মতো সাজানো" data-en="Arranged like an exam script">পরীক্ষার খাতার মতো সাজানো</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.০.৫" data-en="Version 1.0.5">সংস্করণ ১.০.৫</span><a class="btn btn-gold story-dl" href="downloads/BscNotes-1.0.5.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="5" style="--a1:#f3e5c3;--a2:#e6d2a8;--a3:#c0453e;--a-glow:rgba(240,213,168,.4);--btn-text:#6b2118;--a-cat:#a63a34;--a-soft:rgba(192,69,62,.12)"><span class="story-num" data-bn="০৬" data-en="06">০৬</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="টিউশন লেজার" data-en="Tuition Ledger">টিউশন লেজার</h3>
-          <p data-bn="টিউশনের হিসাব কাগজের খাতায় হারিয়ে যায়; এখানে থাকে গোছানো — বকেয়া, খরচ আর ওয়ালেট এক নজরে।" data-en="Tuition accounts get lost in paper notebooks; here they stay tidy — dues, expenses and wallets at a glance.">টিউশনের হিসাব কাগজের খাতায় হারিয়ে যায়; এখানে থাকে গোছানো — বকেয়া, খরচ আর ওয়ালেট এক নজরে।</p>
-          <ul class="story-feats"><li><span data-bn="আয়, বকেয়া ও খরচ" data-en="Income, dues and expenses">আয়, বকেয়া ও খরচ</span></li><li><span data-bn="ওয়ালেটের হিসাব" data-en="Wallet balances">ওয়ালেটের হিসাব</span></li><li><span data-bn="ঋণের আলাদা খাতা" data-en="A separate loan ledger">ঋণের আলাদা খাতা</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.০.২৫" data-en="Version 1.0.25">সংস্করণ ১.০.২৫</span><a class="btn btn-gold story-dl" href="downloads/TuitionLedger-1.0.25.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="6" style="--a1:#7c3aed;--a2:#c2410c;--a3:#be185d;--a-glow:rgba(244,114,182,.45);--btn-text:#ffffff;--a-cat:#f9a8d4;--a-soft:rgba(219,39,119,.15)"><span class="story-num" data-bn="০৭" data-en="07">০৭</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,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" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="আহার" data-en="Ahar">আহার</h3>
-          <p data-bn="প্রতিদিনের খাবার, প্রোটিন আর পানির হিসাব — নিজের যত্ন নেওয়া সহজ হোক।" data-en="Daily food, protein and water, kept in order — so taking care of yourself gets easier.">প্রতিদিনের খাবার, প্রোটিন আর পানির হিসাব — নিজের যত্ন নেওয়া সহজ হোক।</p>
-          <ul class="story-feats"><li><span data-bn="৩০ দিনের খাবারের রুটিন" data-en="30-day food routine">৩০ দিনের খাবারের রুটিন</span></li><li><span data-bn="প্রোটিন ও পানির হিসাব" data-en="Protein and water tracking">প্রোটিন ও পানির হিসাব</span></li><li><span data-bn="সময়মতো মনে করিয়ে দেওয়া" data-en="Timely reminders">সময়মতো মনে করিয়ে দেওয়া</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.০.৭" data-en="Version 1.0.7">সংস্করণ ১.০.৭</span><a class="btn btn-gold story-dl" href="downloads/Ahar-1.0.7.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        <article class="story" data-story="7" style="--a1:#c2410c;--a2:#431407;--a3:#fb923c;--a-glow:rgba(251,146,60,.48);--btn-text:#ffffff;--a-cat:#fdba74;--a-soft:rgba(251,146,60,.14)"><span class="story-num" data-bn="০৮" data-en="08">০৮</span>
-          <img decoding="async" class="story-icon" src="data:image/webp;base64,UklGRg4FAABXRUJQVlA4IAIFAACQHACdASqQAJAAPlEkj0WjoiET+G08OAUEpu3V9be1HNPZ7T/Hf2x55rbDvvzTiB+j77v/Uvy47T3mAfo3+t3XM8wH/V8Wb3N/kB7gH6Rf//sFf2O9gD9pfSk/Zr4S/27/cL2y2jTNjlk6UTFt6E+c/6n4DJdazz/xfiq1F95YQV1mIcsQ6bESyMh9MRHrOhiLucjfXrw4LyYJHaqWXYGZsuTrOb0iejYVSNA1T4Tnrp52XzVbC1Aqa3CHQodTzr+KTtJLq4UBzXjfrYJ8EtVtYvPeuBjSH35KWYisaQqaLBVBIOmyVGe1vGB1JoAA/vy4f2nmUGzs48ZFQAAUZ91HtOyhpaKpd0zhuQF3EeuPzf2rv/Y6Ke4i9n1zq/PNjZeG4REwMiRWOY6ryG6//lvZQSHdA/woYABT5KaV5x26rtwvienmO1C+4s20KMjh8V9RgwbnZsx06GJjTeuL7iXSA1K4SyNX3uFWhl+cXAUerIUmLPDut63yHfqDGztj6oYz6sdYP5WLNPMIBcgXeSiryQ0/8CVHZSAhlRTeN3iGHpuJlU3Ngah78cxdlFcBipaIRYndCuLS6j4kpDTD2VPsivEw+39tzNtJxbpIFloSImyDz5osgEX9sX9/49s7Y/IHMoeVevZMMFTf425yAJBUgf8kDMdVa1FddwRMa6/am/LA1p/2TpdtS3szrsUrsfpWb63dkDAwOrfCsyaRSSEhtvE+ijfjy8DILWfVlZefagut9SHX9wg48rP/k47VUE4LaL+i2UZR48oGctoV8msAKwPAGaJdOLy9iW/xoN1NT3XqG+2oFE6V4/ALEm3auVwghjjjYzIJgfEouIeWZwxCNl6BlsEXl80rWyHYNEbSliuNGemtFHw6ncz9M/DOtH17dXBBp/ku++Vd97GG52JtZ1HiwlIsMHBr023/gIjLwagHZnjKG/bPCJ93xdNyPZ9qN2swEvV/VOZLQFV+impFFaqrkd0he+q9fxEXf4HSvhDyAGg/YaaUAKtLCcHhRz6gqzCpkc/lsjGEOZ4UxmF+NxLsWTDfMfU44zZfrirLtP7w9L8Fu7otS3ZZtWWJY0MhLTUgTRBBUV59G36dHQLG2Eb2TTpn8zaSViqPvBdSL0Ttz9j5RPz1KRdMT7X/0bZPpLjh/fSyLvK1/vf0x1ZXx8/ydjXTfbRcDPfc6xx003K/yleVqy21Kz//C38Xy8Bp1JBkGysQskeWOGOIMN2GsamYhEZ9GbWcne8zJIQGjLAsMXXeELRreUJvI8AoGmgsTit3D2m0+41IMdGR+RwBCaWjpJFk3ZL+SqK+N7JrhuNIc6Wpkh/ye0OoMoccMpYm1bEqB0gLMwX1TeaA7AkR9YyycjCX6l0PDs1DG8oSsH4vvwQxwT6oEOB/Cf2S2ed9U8WpNfPeez+gYUJLiKQ10Z/0GbRdW+A9phX2x+/lDgEr7b7Hp/rXOvzQz3BCT15zMODaIRh3TcWKsvOqU7h10YPZbP4k+gKvg9/gf+Cdv+wNQMSYOBW776wg2VbGdhBzghMqevjI25AP8r/o5EBSKGf8Sw06lL/4d/zZskI94LTK+o6/m+16luAXKMNXLP++6mVS31jBiii//zMAJZgleF6GhyX/AXb2y0oQpu//3oMFc5t+D9//Q6/++8/9SlluKoLj34w6BHVTf4P0U/qQf+XJ/3YppFZ+R8pJRkylaAAA" alt="" width="144" height="144" loading="lazy">
-          <h3 data-bn="EMBERFALL" data-en="EMBERFALL">EMBERFALL</h3>
-          <p data-bn="নিজের এলাকা সাভারই খেলার মাঠ — তাপ, শব্দ আর অবস্থান বুঝে টিকে থাকার লড়াই।" data-en="His own Savar is the arena — a fight to survive by heat, sound and position.">নিজের এলাকা সাভারই খেলার মাঠ — তাপ, শব্দ আর অবস্থান বুঝে টিকে থাকার লড়াই।</p>
-          <ul class="story-feats"><li><span data-bn="সাভারের ম্যাপে খেলা" data-en="Played on a Savar map">সাভারের ম্যাপে খেলা</span></li><li><span data-bn="তাপ, শব্দ আর অবস্থান" data-en="Heat, sound and position">তাপ, শব্দ আর অবস্থান</span></li><li><span data-bn="পরীক্ষামূলক সংস্করণ" data-en="Test version">পরীক্ষামূলক সংস্করণ</span></li></ul>
-          <span class="story-ver" data-bn="সংস্করণ ১.২.১ · পরীক্ষামূলক" data-en="Version 1.2.1 · Test">সংস্করণ ১.২.১ · পরীক্ষামূলক</span><a class="btn btn-gold story-dl" href="downloads/Emberfall-1.2.1.apk" download><span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span></a>
-        </article>
-        </div>
+      <div class="why-reasons">
+        <article class="why-card reveal"><span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M12 17.2s-2.6-1.7-2.6-3.4c0-.9.7-1.6 1.5-1.6.5 0 .9.3 1.1.7.2-.4.6-.7 1.1-.7.8 0 1.5.7 1.5 1.6 0 1.7-2.6 3.4-2.6 3.4Z"/></svg></span><h3 data-bn="নিজের প্রয়োজনে বানানো" data-en="Built for a real need">নিজের প্রয়োজনে বানানো</h3><p data-bn="কুরআন, নামাজ, পড়াশোনা, হিসাব — রোজের জীবনের কাজ সহজ করতেই প্রতিটা অ্যাপ।" data-en="Quran, prayer, study, accounts — each app exists to make daily life easier.">কুরআন, নামাজ, পড়াশোনা, হিসাব — রোজের জীবনের কাজ সহজ করতেই প্রতিটা অ্যাপ।</p></article>
+        <article class="why-card reveal"><span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="8" width="17" height="4"/><path d="M5.5 12v8h13v-8M12 8v12"/><path d="M12 8c-4 0-4.8-4.5-2.4-4.5C11.4 3.5 12 8 12 8Zm0 0c4 0 4.8-4.5 2.4-4.5C12.6 3.5 12 8 12 8Z"/></svg></span><h3 data-bn="সবার জন্য ফ্রি" data-en="Free for everyone">সবার জন্য ফ্রি</h3><p data-bn="আটটা অ্যাপই ফ্রি ডাউনলোড — যেটা দরকার, সেটাই নামিয়ে নিন।" data-en="All eight apps are free to download — take whichever you need.">আটটা অ্যাপই ফ্রি ডাউনলোড — যেটা দরকার, সেটাই নামিয়ে নিন।</p></article>
+        <article class="why-card reveal"><span class="why-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 5h3"/><path d="m9.3 13.2 2 2 3.6-3.9"/></svg></span><h3 data-bn="তথ্য নিজের ফোনেই থাকে" data-en="Your data stays on your phone">তথ্য নিজের ফোনেই থাকে</h3><p data-bn="বেশিরভাগ তথ্য নিজের ফোনেই থাকে, অ্যাকাউন্ট খোলার ঝামেলা ছাড়াই।" data-en="Most of your information stays on your own phone, with no account to open.">বেশিরভাগ তথ্য নিজের ফোনেই থাকে, অ্যাকাউন্ট খোলার ঝামেলা ছাড়াই।</p></article>
       </div>
+      <div class="why-strip" role="group" aria-label="Apps"><button class="why-app reveal" type="button" data-why-app="0" style="--a1:#0b6e4f;--a2:#06402e;--a3:#d4af5a;--a-glow:rgba(52,199,141,.45)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="0" alt=""></span><b data-bn="Nurul Quran" data-en="Nurul Quran">Nurul Quran</b></button><button class="why-app reveal" type="button" data-why-app="1" style="--a1:#1d4ed8;--a2:#172554;--a3:#60a5fa;--a-glow:rgba(96,165,250,.45)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="1" alt=""></span><b data-bn="Nur Guardian" data-en="Nur Guardian">Nur Guardian</b></button><button class="why-app reveal" type="button" data-why-app="2" style="--a1:#7c3aed;--a2:#4c1d95;--a3:#c4b5fd;--a-glow:rgba(167,139,250,.45)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="2" alt=""></span><b data-bn="Nur Assistant" data-en="Nur Assistant">Nur Assistant</b></button><button class="why-app reveal" type="button" data-why-app="3" style="--a1:#0f766e;--a2:#134e4a;--a3:#fb923c;--a-glow:rgba(45,212,191,.42)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="3" alt=""></span><b data-bn="BSc Tech Prep" data-en="BSc Tech Prep">BSc Tech Prep</b></button><button class="why-app reveal" type="button" data-why-app="4" style="--a1:#4f46e5;--a2:#312e81;--a3:#a5b4fc;--a-glow:rgba(129,140,248,.45)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="4" alt=""></span><b data-bn="BSc Notes" data-en="BSc Notes">BSc Notes</b></button><button class="why-app reveal" type="button" data-why-app="5" style="--a1:#f3e5c3;--a2:#e6d2a8;--a3:#c0453e;--a-glow:rgba(240,213,168,.4)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="5" alt=""></span><b data-bn="টিউশন লেজার" data-en="Tuition Ledger">টিউশন লেজার</b></button><button class="why-app reveal" type="button" data-why-app="6" style="--a1:#7c3aed;--a2:#c2410c;--a3:#be185d;--a-glow:rgba(244,114,182,.45)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="6" alt=""></span><b data-bn="আহার" data-en="Ahar">আহার</b></button><button class="why-app reveal" type="button" data-why-app="7" style="--a1:#c2410c;--a2:#431407;--a3:#fb923c;--a-glow:rgba(251,146,60,.48)" aria-haspopup="dialog"><span class="why-shot"><img loading="lazy" decoding="async" data-why-shot="7" alt=""></span><b data-bn="EMBERFALL" data-en="EMBERFALL">EMBERFALL</b></button></div>
     </div>
   </section>
 
@@ -2044,7 +1829,7 @@
 
 
   /* ----- Screenshot galleries: several real shots per app -----
-     Hero, story and detail-sheet phones share one gallery engine:
+     Hero and detail-sheet phones share one gallery engine:
      auto-advance crossfade, app-colour dots, tap sides / swipe,
      pause on interaction, reduced motion, off-screen or hidden tab. */
   function shotClass(app){ return "shot" + (app.icon === "ember" ? " wide" : ""); }
@@ -2245,7 +2030,6 @@
     btn.setAttribute("aria-label", (lang === "bn") ? "Switch to English" : "বাংলায় বদলান");
     paintPhone(APPS[currentApp]);
     paintSky();
-    if (typeof paintStory === "function" && currentStory >= 0) paintStory(currentStory);
     try { window.localStorage.setItem("apps-site-lang", lang); } catch (e) {}
   }
   btn.addEventListener("click", function(){ applyLang(lang === "bn" ? "en" : "bn"); });
@@ -2288,85 +2072,6 @@
     revealEls.forEach(function(el){ io.observe(el); });
   } else {
     revealEls.forEach(function(el){ el.classList.add("in"); });
-  }
-
-  /* ----- Story showcase: scrolling changes the phone ----- */
-  var storyEls = Array.prototype.slice.call(document.querySelectorAll(".story[data-story]"));
-  var storyGal = makeGallery({
-    layers:[document.getElementById("storyShotA"), document.getElementById("storyShotB")],
-    dots:document.getElementById("storyShotDots"),
-    host:document.querySelector(".story-phone .screen")
-  });
-  var currentStory = -1, storyAmb = 0;
-  function paintStory(index){
-    var app = APPS[index];
-    document.getElementById("storyPhoneIcon").src = ICONIMG[app.icon];
-    document.getElementById("storyPhoneName").textContent = app.name[lang];
-    document.getElementById("storyPhoneMeta").textContent = app.meta[lang];
-    document.getElementById("storyBg").style.background =
-      "linear-gradient(165deg," + app.c1 + "," + app.c2 + " 78%)";
-    document.getElementById("storyGlow").style.background =
-      "radial-gradient(ellipse," + app.glow + ",transparent 70%)";
-    var wrap = document.querySelector(".story-phone-wrap");
-    if (wrap){
-      wrap.style.setProperty("--a1", app.c1); wrap.style.setProperty("--a2", app.c2);
-      wrap.style.setProperty("--a3", app.a3); wrap.style.setProperty("--a-glow", app.glow);
-    }
-  }
-  function showStory(index){
-    if (index === currentStory) return;
-    currentStory = index;
-    var app = APPS[index];
-    storyEls.forEach(function(el, i){ el.classList.toggle("active", i === index); });
-    var dots = document.querySelectorAll("#storyDots button");
-    dots.forEach(function(d, i){ d.classList.toggle("on", i === index); });
-    storyGal.setApp(index);
-    var amb = [document.getElementById("storyAmbA"), document.getElementById("storyAmbB")];
-    var na = 1 - storyAmb;
-    amb[na].style.background =
-      "radial-gradient(720px 460px at 18% 30%," + app.glow + ",transparent 62%)," +
-      "radial-gradient(640px 420px at 88% 72%," + app.soft + ",transparent 64%)";
-    amb[na].classList.add("on"); amb[storyAmb].classList.remove("on"); storyAmb = na;
-    paintStory(index);
-  }
-  if (storyEls.length){
-    (function(){
-      var box = document.getElementById("storyDots");
-      box.innerHTML = ""; box.removeAttribute("aria-hidden");
-      storyEls.forEach(function(el, i){
-        var b = document.createElement("button");
-        b.type = "button";
-        b.setAttribute("aria-label", APPS[i].name.en);
-        b.innerHTML = "<i></i>";
-        b.addEventListener("click", function(){
-          el.scrollIntoView({behavior: reduced ? "auto" : "smooth", block:"center"});
-        });
-        box.appendChild(b);
-      });
-    })();
-    showStory(0);
-    storyGal.start();
-    if ("IntersectionObserver" in window){
-      var storyIO = null, storyMobile = null;
-      function armStoryIO(){
-        var mobile = window.matchMedia("(max-width:980px)").matches;
-        if (mobile === storyMobile && storyIO) return;
-        storyMobile = mobile;
-        if (storyIO) storyIO.disconnect();
-        /* Mobile: sticky phone occupies the top ~45% of the viewport, so
-           the active band sits lower (58%–84%); desktop keeps centre band. */
-        storyIO = new IntersectionObserver(function(entries){
-          entries.forEach(function(en){
-            if (en.isIntersecting) showStory(parseInt(en.target.getAttribute("data-story"), 10));
-          });
-        }, {rootMargin: mobile ? "-58% 0px -16% 0px" : "-42% 0px -42% 0px", threshold:0});
-        storyEls.forEach(function(el){ storyIO.observe(el); });
-      }
-      armStoryIO();
-      window.addEventListener("resize", armStoryIO);
-    } else {
-      storyEls.forEach(function(el){ el.classList.add("active"); });
-    }
   }
 
   /* ----- Pointer light + orbit parallax ----- */
@@ -2532,6 +2237,17 @@
       if ((ev.key === "Enter" || ev.key === " ") && !ev.target.closest("a")){
         ev.preventDefault(); openSheet(idx, card);
       }
+    });
+  });
+  /* Why section: one screenshot per app, tap opens the detail sheet */
+  document.querySelectorAll("[data-why-shot]").forEach(function(img){
+    var a = APPS[parseInt(img.getAttribute("data-why-shot"), 10)];
+    var list = GALLERY[a.icon] || [];
+    if (list.length) img.src = list[0];
+  });
+  document.querySelectorAll("[data-why-app]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      openSheet(parseInt(btn.getAttribute("data-why-app"), 10), btn);
     });
   });
   document.getElementById("sheetClose").addEventListener("click", closeSheet);
