@@ -1179,6 +1179,101 @@
   #appSheet[data-app="5"] .sheet-cat{color:#a63a34}
   #appSheet[data-app="7"] .sheet-shot{background:radial-gradient(300px 220px at 50% 42%,rgba(251,146,60,.3),transparent 70%),
     linear-gradient(165deg,#2a1a12,#14100d)}
+
+  /* ===== v8: mobile story — compact sticky phone + glass cards, no empty gaps =====
+     Omar's phone screenshot: each article was 58svh with centred text, so
+     huge dark gaps. Mobile now: phone pinned compact under the nav
+     (~124px wide ≈ 256px tall + label beside it), articles as compact
+     glass cards on a timeline, per-app glow fills the background. */
+  .story-dots{display:none}
+  @media (max-width:980px){
+    .stories{padding:54px 0 30px;margin:10px 8px 0;border-radius:30px}
+    .stories::before{content:"";position:absolute;inset:0;pointer-events:none;
+      background:
+        radial-gradient(420px 300px at 88% 6%,rgba(251,113,133,.16),transparent 62%),
+        radial-gradient(460px 340px at 6% 34%,rgba(124,92,255,.2),transparent 62%),
+        radial-gradient(420px 300px at 92% 68%,rgba(56,130,246,.14),transparent 62%),
+        radial-gradient(1.6px 1.6px at 18% 12%,rgba(255,255,255,.75),transparent 60%),
+        radial-gradient(1.3px 1.3px at 78% 22%,rgba(255,255,255,.6),transparent 60%),
+        radial-gradient(1.5px 1.5px at 34% 46%,rgba(255,255,255,.55),transparent 60%),
+        radial-gradient(1.3px 1.3px at 64% 58%,rgba(255,255,255,.65),transparent 60%),
+        radial-gradient(1.6px 1.6px at 24% 78%,rgba(255,255,255,.6),transparent 60%),
+        radial-gradient(1.3px 1.3px at 84% 88%,rgba(255,255,255,.55),transparent 60%)}
+    .stories .section-head{margin-bottom:16px}
+    .story-grid{display:block;position:relative}
+    /* compact sticky phone bar */
+    .story-phone-wrap{position:sticky;top:76px;z-index:6;height:auto;min-height:0;
+      flex-direction:row;justify-content:center;align-items:center;gap:16px;
+      padding:12px 14px;margin-bottom:18px;border-radius:28px;
+      background:linear-gradient(165deg,rgba(29,20,64,.92),rgba(13,11,36,.88));
+      border:1px solid rgba(255,255,255,.12);
+      box-shadow:0 22px 48px rgba(0,0,0,.45),0 0 44px var(--a-glow,transparent),inset 0 1px 0 rgba(255,255,255,.14);
+      backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+      transition:box-shadow .6s var(--ease)}
+    .story-phone{width:min(124px,32vw);border-radius:30px;padding:6px;flex:0 0 auto}
+    .story-phone .screen{border-radius:25px}
+    .ring-story{width:230px;height:230px;top:50%;left:26%}
+    .story-phone-label{flex-direction:column;align-items:flex-start;gap:8px;text-align:left}
+    .story-phone-label img{width:40px;height:40px;border-radius:12px}
+    .story-phone-label b{font-size:1.08rem}
+    .story-phone-label small{font-size:.86rem;line-height:1.45}
+    .story-dots{display:flex;gap:6px;margin-top:2px}
+    .story-dots i{width:7px;height:7px;border-radius:99px;background:rgba(255,255,255,.22);
+      transition:all .45s var(--spring)}
+    .story-dots i.on{width:22px;background:linear-gradient(90deg,var(--a1,#7c5cff),var(--a3,#fb7185));
+      box-shadow:0 0 12px var(--a-glow,transparent)}
+    /* timeline + compact glass article cards */
+    .story-list{position:relative;padding-left:24px;display:grid;gap:16px}
+    .story-list::before{content:"";position:absolute;left:7px;top:14px;bottom:14px;width:2px;border-radius:2px;
+      background:linear-gradient(180deg,rgba(124,92,255,.65),rgba(251,113,133,.5),rgba(56,130,246,.55),rgba(251,146,60,.55));
+      opacity:.55}
+    .story{min-height:0;justify-content:flex-start;padding:20px 20px 22px;opacity:.68;position:relative;
+      display:grid;grid-template-columns:56px 1fr;column-gap:14px;align-items:center;
+      border-radius:26px;border:1px solid var(--a-soft,rgba(255,255,255,.12));
+      background:radial-gradient(340px 200px at 88% -10%,var(--a-soft,transparent),transparent 64%),
+        linear-gradient(165deg,rgba(255,255,255,.075),rgba(255,255,255,.03));
+      box-shadow:0 16px 38px rgba(0,0,0,.32),inset 0 1px 0 rgba(255,255,255,.1);
+      transition:opacity .5s var(--ease),box-shadow .5s var(--ease),border-color .5s var(--ease)}
+    .story::before{content:"";position:absolute;left:-23px;top:34px;width:12px;height:12px;border-radius:50%;
+      background:var(--a3,#c4b5fd);border:2px solid #171233;box-shadow:0 0 0 2px var(--a-soft,transparent);
+      transition:all .45s var(--spring)}
+    .story.active{opacity:1;border-color:var(--a-glow,rgba(255,255,255,.2));
+      box-shadow:0 20px 46px rgba(0,0,0,.4),0 0 36px var(--a-glow,transparent),inset 0 1px 0 rgba(255,255,255,.14)}
+    .story.active::before{transform:scale(1.45);box-shadow:0 0 16px var(--a-glow,transparent)}
+    .story-icon{width:56px;height:56px;border-radius:17px;grid-row:1}
+    .story h3{font-size:1.42rem;margin:0;grid-row:1}
+    .story p{grid-column:1/-1;font-size:1.02rem;line-height:1.65;margin-top:14px}
+    .story-feats{grid-column:1/-1;margin:14px 0 2px;gap:8px}
+    .story-feats li{font-size:.99rem}
+    .story-dl{grid-column:1/-1;width:100%;justify-content:center;min-height:52px;margin-top:18px;font-size:1.02rem}
+    /* টিউশন লেজার card keeps khata paper on mobile too */
+    .story[data-story="5"]{background:radial-gradient(340px 200px at 88% -10%,rgba(192,69,62,.12),transparent 64%),
+        linear-gradient(165deg,#fffaf0,#f7ecd2);border-color:#e8d5ae;
+      box-shadow:inset 6px 0 0 #c0453e,0 16px 38px rgba(0,0,0,.32)}
+    .story[data-story="5"] h3{color:#3a2c22}
+    .story[data-story="5"] p{color:#6b5744}
+    .story[data-story="5"] .story-feats li{color:#4a382a}
+    .story[data-story="7"]{background:radial-gradient(340px 200px at 88% -10%,rgba(251,146,60,.18),transparent 64%),
+        linear-gradient(165deg,#211713,#14100d)}
+  }
+  @media (max-width:560px){
+    /* tighten other sections so nothing feels empty on a phone */
+    .hero{padding:96px 0 36px}
+    .hero-grid{gap:34px}
+    section{padding:40px 0}
+    .section-head{margin-bottom:22px}
+    .marquee{padding:10px 0}
+    .featured{padding:28px 20px;gap:26px}
+    .grid{gap:16px}
+    .card{padding:20px}
+    .chips{margin-bottom:18px}
+    .about-box{padding:26px 20px;gap:20px}
+    .closing{padding:18px 0 44px}
+    .closing-box{padding:36px 20px}
+    footer{padding:34px 0 40px}
+    .story-phone-wrap{top:72px;padding:10px 12px;gap:13px}
+    .story-phone{width:min(116px,31vw)}
+  }
 </style>
 </head>
 <body>
@@ -1332,7 +1427,7 @@
           </div>
           <div class="story-phone-label">
                 <img loading="lazy" decoding="async" id="storyPhoneIcon" alt="" width="144" height="144" src="data:image/webp;base64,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">
-                <div><b id="storyPhoneName">Nurul Quran</b><small id="storyPhoneMeta"></small></div>
+                <div><b id="storyPhoneName">Nurul Quran</b><small id="storyPhoneMeta"></small><span class="story-dots" id="storyDots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
           </div>
         </div>
         <div class="story-list">
@@ -1947,6 +2042,8 @@
     currentStory = index;
     var app = APPS[index];
     storyEls.forEach(function(el, i){ el.classList.toggle("active", i === index); });
+    var dots = document.querySelectorAll("#storyDots i");
+    dots.forEach(function(d, i){ d.classList.toggle("on", i === index); });
     var next = 1 - storyActiveBg;
     storyShots[next].src = SHOTS[app.icon] || ICONIMG[app.icon];
     storyShots[next].className = "shot" + (SHOTS[app.icon] ? (app.icon === "ember" ? " wide" : "") : " contain");
@@ -1959,12 +2056,23 @@
   if (storyEls.length){
     showStory(0);
     if ("IntersectionObserver" in window){
-      var storyIO = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){
-          if (en.isIntersecting) showStory(parseInt(en.target.getAttribute("data-story"), 10));
-        });
-      }, {rootMargin:"-42% 0px -42% 0px", threshold:0});
-      storyEls.forEach(function(el){ storyIO.observe(el); });
+      var storyIO = null, storyMobile = null;
+      function armStoryIO(){
+        var mobile = window.matchMedia("(max-width:980px)").matches;
+        if (mobile === storyMobile && storyIO) return;
+        storyMobile = mobile;
+        if (storyIO) storyIO.disconnect();
+        /* Mobile: sticky phone occupies the top ~45% of the viewport, so
+           the active band sits lower (58%–84%); desktop keeps centre band. */
+        storyIO = new IntersectionObserver(function(entries){
+          entries.forEach(function(en){
+            if (en.isIntersecting) showStory(parseInt(en.target.getAttribute("data-story"), 10));
+          });
+        }, {rootMargin: mobile ? "-58% 0px -16% 0px" : "-42% 0px -42% 0px", threshold:0});
+        storyEls.forEach(function(el){ storyIO.observe(el); });
+      }
+      armStoryIO();
+      window.addEventListener("resize", armStoryIO);
     } else {
       storyEls.forEach(function(el){ el.classList.add("active"); });
     }
