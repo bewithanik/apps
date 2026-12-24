@@ -1,6 +1,6 @@
-# Omor Faruk Apps — website
+# Omar's Apps (ওমরের অ্যাপ) — website
 
-Static website showcasing Omor Faruk's eight Android apps, with direct APK
+Static website showcasing Omar's eight Android apps (developer: Omor Faruk), with direct APK
 downloads for seven of them. Nurul Quran downloads via APKPure because of
 its large file size.
 
