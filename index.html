@@ -1318,6 +1318,65 @@
     .story-phone{width:min(128px,34vw)}
     .story-phone-wrap{padding:10px 12px}
   }
+
+  /* ===== v10: mobile hero — Omar's 19:24 phone screenshot =====
+     Nav pill overlapped the phone, logo covered the first link, brand name
+     was squeezed out, phone dominated, caption card had an empty left half,
+     tile icon frames were thick, back-to-top covered the EMBERFALL label. */
+  @media (max-width:980px){
+    header{inset:10px 0 auto}
+    .nav-bar{height:56px;min-height:56px;padding:6px 8px 6px 10px;gap:6px;
+      background:rgba(18,14,44,.9)}
+    .brand{gap:7px;min-height:44px;flex:0 0 auto}
+    .brand-mark,.brand-mark svg{width:30px;height:30px;flex-basis:30px}
+    .brand span:last-child{font-size:.88rem;white-space:nowrap}
+    nav{gap:2px;min-width:0}
+    nav a{font-size:.86rem;padding:6px 8px;min-height:44px;white-space:nowrap}
+    .lang-btn{min-height:44px;padding:6px 13px;margin-left:4px;font-size:.86rem}
+    .hero{padding:92px 0 40px}
+    .hero-grid{gap:30px}
+    .phone-zone{gap:12px;width:100%}
+    .phone-zone .phone{width:min(280px,66vw);border-radius:40px;padding:7px}
+    .phone-zone .screen{border-radius:33px}
+    .ring-light{top:250px;width:400px;height:400px}
+    .screen-body{width:min(430px,100%);justify-content:flex-start;align-items:center;
+      flex-wrap:wrap;text-align:left;gap:10px 12px;padding:14px}
+    .screen-body .phone-icon{width:48px;height:48px;flex:0 0 48px;border-radius:14px}
+    .phone-caption-text{flex:1 1 0;min-width:0;text-align:left}
+    .screen-body .phone-name{font-size:1.18rem;line-height:1.25}
+    .screen-body .phone-meta{font-size:.86rem}
+    .screen-body .phone-dl{flex:1 1 100%;margin:2px 0 0;min-height:52px;
+      justify-content:center;padding:12px 18px}
+    .app-picker{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%}
+    .pick{min-width:0;min-height:86px;padding:10px 2px 8px;gap:6px}
+    .pick .pick-icon{width:42px;height:42px;border-radius:12px;padding:2px}
+    .pick .pick-icon img{border-radius:10px}
+    .pick small{font-size:.68rem;line-height:1.3;min-height:2.6em;width:100%;
+      display:flex;align-items:flex-start;justify-content:center;text-align:center;
+      overflow-wrap:break-word}
+    .picker-caption{line-height:1.55;padding:2px 8px 4px}
+    .marquee{padding:16px 0 18px}
+    .mq-item{line-height:1.5;padding-block:2px}
+    #backTop{width:44px;height:44px;right:max(12px,env(safe-area-inset-right));
+      bottom:max(12px,env(safe-area-inset-bottom))}
+    #backTop svg{width:20px;height:20px}
+  }
+  @media (max-width:700px){
+    /* logo only + links + EN: brand text returns above 700px, nothing overlaps */
+    .brand span:last-child{display:none}
+    nav{margin-left:auto}
+    nav a{font-size:.84rem;padding:6px 7px}
+    .orbit{display:none}
+  }
+  @media (max-width:560px){
+    .hero{padding:90px 0 36px}
+    .hero-grid{gap:26px}
+    h1{font-size:clamp(1.95rem,9.6vw,2.45rem)}
+    .hero p.lead{font-size:1rem}
+    .hero-actions{margin-top:22px;gap:10px}
+    .phone-zone .phone{width:min(280px,66vw)}
+    .story-phone-wrap{top:74px}
+  }
 </style>
 </head>
 <body>
@@ -2141,7 +2200,7 @@
     var max = document.documentElement.scrollHeight - window.innerHeight;
     var p = max > 0 ? Math.min(1, window.scrollY / max) : 0;
     if (progressBar) progressBar.style.transform = "scaleX(" + p + ")";
-    if (backTop) backTop.classList.toggle("show", window.scrollY > 600);
+    if (backTop) backTop.classList.toggle("show", window.scrollY > Math.max(1100, window.innerHeight * 1.4));
     if (heroEl) heroEl.style.setProperty("--sy", Math.min(window.scrollY, heroEl.offsetHeight).toFixed(0));
     scrollTick = false;
   }
