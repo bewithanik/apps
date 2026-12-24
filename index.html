@@ -1327,6 +1327,57 @@
     .why-app{flex:0 0 104px;scroll-snap-align:start}
   }
   @media (prefers-reduced-motion:reduce){.why-app{transition:none}.why-app:hover{transform:none}}
+
+  /* ===== v13: Omar's 19:51 phone screenshot =====
+     Caption name was truncated and the download button covered the version;
+     orbit icons were huge and cut off at both edges; headline showed through
+     and above the nav pill; moon/arc looked plain and too visible. */
+  header::before{content:"";position:absolute;left:0;right:0;top:-10px;height:88px;
+    pointer-events:none;background:linear-gradient(180deg,rgba(9,7,28,.99) 0 66%,
+    rgba(9,7,28,.9) 82%,rgba(9,7,28,0) 100%)}
+  header .wrap{position:relative;z-index:1}
+  .nav-bar{background:#14102e;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .hero{padding-top:98px}
+  /* caption text can never be truncated or covered, on any width */
+  .screen-body .phone-name{white-space:normal;overflow:visible;text-overflow:clip}
+  .screen-body .phone-meta{white-space:normal;overflow:visible}
+  /* desktop orbit icons stay inside the phone zone */
+  .phone-zone>.orbit[style*="left:-"]{left:0!important}
+  .phone-zone>.orbit[style*="right:-"]{right:0!important}
+  /* softer arc, prettier moon */
+  .daynight{opacity:.72}
+  .arc-path{stroke:rgba(230,222,252,.14);stroke-width:1.2;stroke-dasharray:2 8}
+  .orb.moon{background:
+      radial-gradient(circle at 34% 30%,rgba(255,255,255,.95) 0 8%,transparent 24%),
+      radial-gradient(circle at 68% 34%,#fffdf2 0 30%,#dbe4f2 55%,#93a7c4 82%,#7186a8);
+    box-shadow:0 0 30px 8px rgba(190,205,235,.42),
+      inset -10px 3px 0 rgba(13,18,48,.62),inset 3px 3px 7px rgba(255,255,255,.55)}
+  @media (max-width:980px){
+    .hero{padding-top:94px}
+    /* no floating orbit icons on mobile at all — the old nth-child rule
+       out-specified the earlier display:none, so be explicit here */
+    .phone-zone>.orbit{display:none!important}
+    /* caption: icon + full text on top row, full-width button below.
+       Nothing overlaps, nothing truncates, longest names fit at 360px. */
+    .phone-zone{gap:6px}
+    .phone-zone .phone{width:min(176px,20svh,49vw)}
+    .ring-light{top:132px;width:320px;height:320px}
+    .screen-body{display:grid;width:100%;grid-template-columns:42px minmax(0,1fr);
+      grid-template-areas:"icon text" "dl dl";align-items:center;
+      column-gap:12px;row-gap:8px;padding:10px 14px;border-radius:18px}
+    .screen-body .phone-icon{grid-area:icon;width:42px;height:42px;flex-basis:42px;border-radius:13px}
+    .phone-caption-text{grid-area:text;min-width:0;text-align:left}
+    .screen-body .phone-cat{font-size:.7rem;line-height:1.35}
+    .screen-body .phone-name{font-size:1.08rem;line-height:1.3;overflow-wrap:break-word}
+    .screen-body .phone-meta{font-size:.78rem;line-height:1.4}
+    .screen-body .phone-dl{grid-area:dl;width:100%;margin:0;min-height:46px;
+      justify-content:center;padding:11px 16px;font-size:.95rem}
+    /* moon smaller and subtler, arc barely there */
+    .daynight{inset:-34px 0 auto;height:250px;opacity:.45}
+    .orb{width:24px;height:24px;left:calc(var(--orb-x,78%) - 12px);
+      top:calc(var(--orb-y,18%) - 12px)}
+    .arc-path{stroke:rgba(230,222,252,.1)}
+  }
 </style>
 </head>
 <body>
