@@ -1378,6 +1378,98 @@
       top:calc(var(--orb-y,18%) - 12px)}
     .arc-path{stroke:rgba(230,222,252,.1)}
   }
+
+  /* ===== v14: কেন বানানো — cinematic premium ===== */
+  .why{isolation:isolate;border:1px solid rgba(196,181,253,.16);
+    box-shadow:0 40px 90px rgba(5,3,24,.55),inset 0 1px 0 rgba(255,255,255,.08);
+    background:
+      radial-gradient(720px 380px at 8% -6%,rgba(124,92,255,.42),transparent 62%),
+      radial-gradient(640px 360px at 96% 12%,rgba(59,130,246,.30),transparent 60%),
+      radial-gradient(700px 420px at 82% 108%,rgba(251,113,133,.30),transparent 62%),
+      radial-gradient(520px 300px at 18% 112%,rgba(45,212,191,.16),transparent 60%),
+      linear-gradient(168deg,#1b1442,#0c0a22 72%)}
+  .why::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.9;
+    background-image:
+      radial-gradient(1.6px 1.6px at 12% 18%,rgba(255,255,255,.9),transparent 60%),
+      radial-gradient(1.2px 1.2px at 28% 8%,rgba(255,255,255,.65),transparent 60%),
+      radial-gradient(1.8px 1.8px at 46% 14%,rgba(255,255,255,.8),transparent 60%),
+      radial-gradient(1.2px 1.2px at 63% 6%,rgba(255,255,255,.55),transparent 60%),
+      radial-gradient(1.6px 1.6px at 79% 16%,rgba(255,255,255,.85),transparent 60%),
+      radial-gradient(1.2px 1.2px at 91% 30%,rgba(255,255,255,.6),transparent 60%),
+      radial-gradient(1.4px 1.4px at 6% 44%,rgba(255,255,255,.5),transparent 60%),
+      radial-gradient(1.4px 1.4px at 95% 58%,rgba(255,255,255,.5),transparent 60%),
+      radial-gradient(1.2px 1.2px at 36% 92%,rgba(255,255,255,.45),transparent 60%),
+      radial-gradient(1.6px 1.6px at 70% 88%,rgba(255,255,255,.55),transparent 60%)}
+  .why::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;border-radius:inherit;
+    background:radial-gradient(120% 90% at 50% 40%,transparent 55%,rgba(4,2,18,.5) 100%);
+    box-shadow:inset 0 0 120px rgba(4,2,18,.55)}
+  .why .wrap{position:relative;z-index:1}
+  .why .section-head{position:relative;text-align:center;margin-inline:auto;padding-top:8px}
+  .why .section-head::before{content:"";position:absolute;left:50%;top:-58px;width:190px;height:190px;
+    transform:translateX(-50%);border-radius:50%;pointer-events:none;opacity:.55;
+    background:conic-gradient(from 210deg,transparent 0 18%,rgba(196,181,253,.85) 30%,rgba(251,113,133,.9) 44%,rgba(255,217,168,.95) 52%,transparent 66% 100%);
+    -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));
+            mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));
+    filter:drop-shadow(0 0 14px rgba(251,113,133,.45));animation:whyRing 26s linear infinite}
+  @keyframes whyRing{to{transform:translateX(-50%) rotate(360deg)}}
+  .why .kicker{display:inline-block;padding:7px 16px;border-radius:999px;color:#e9e2ff;
+    border:1px solid rgba(196,181,253,.35);background:rgba(124,92,255,.16);
+    box-shadow:0 8px 24px rgba(124,92,255,.25),inset 0 1px 0 rgba(255,255,255,.18);letter-spacing:.02em}
+  .why .section-head h2{font-size:clamp(2.5rem,6vw,3.7rem);line-height:1.18;margin:16px 0 12px;
+    background:linear-gradient(100deg,#fff 20%,#c4b5fd 38%,#fb7185 52%,#ffd9a8 62%,#fff 80%);
+    background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:shimmer 7s ease-in-out infinite}
+  .why .section-head p{margin-inline:auto;font-size:1.08rem;line-height:1.75;color:rgba(244,241,255,.85)}
+  .why-card{position:relative;padding:30px 26px 28px;border-radius:28px;border:1px solid transparent;
+    background:linear-gradient(165deg,rgba(255,255,255,.10),rgba(255,255,255,.03)) padding-box,
+      linear-gradient(150deg,rgba(196,181,253,.55),rgba(251,113,133,.35) 55%,rgba(96,165,250,.4)) border-box;
+    box-shadow:0 26px 54px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.14);
+    transition:transform .45s var(--spring),box-shadow .45s var(--ease)}
+  .why-card:nth-child(2){--d:.12s}.why-card:nth-child(3){--d:.24s}
+  .why-card:hover,.why-card:active{transform:translateY(-7px);
+    box-shadow:0 36px 70px rgba(0,0,0,.45),0 0 44px rgba(124,92,255,.35),inset 0 1px 0 rgba(255,255,255,.18)}
+  .why-ico{width:66px;height:66px;border-radius:50%;
+    box-shadow:0 16px 36px rgba(251,113,133,.45),0 0 0 6px rgba(255,255,255,.06),inset 0 2px 6px rgba(255,255,255,.45),inset 0 -8px 16px rgba(0,0,0,.25)}
+  .why-card:nth-child(2) .why-ico{box-shadow:0 16px 36px rgba(45,212,191,.42),0 0 0 6px rgba(255,255,255,.06),inset 0 2px 6px rgba(255,255,255,.45),inset 0 -8px 16px rgba(0,0,0,.25)}
+  .why-card:nth-child(3) .why-ico{box-shadow:0 16px 36px rgba(96,165,250,.45),0 0 0 6px rgba(255,255,255,.06),inset 0 2px 6px rgba(255,255,255,.45),inset 0 -8px 16px rgba(0,0,0,.25)}
+  .why-ico svg{width:32px;height:32px}
+  .why-card h3{margin:20px 0 9px;font-size:1.3rem}
+  .why-card p{font-size:1rem}
+  .why-strip{padding:14px 4px 10px}
+  .why-app{padding:16px 8px 15px;border-radius:26px;border:1px solid rgba(255,255,255,.12);
+    background:linear-gradient(175deg,var(--a-soft,rgba(255,255,255,.08)),rgba(255,255,255,.02));
+    box-shadow:0 18px 38px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
+  .why-app:nth-child(2){--d:.06s}.why-app:nth-child(3){--d:.12s}.why-app:nth-child(4){--d:.18s}
+  .why-app:nth-child(5){--d:.24s}.why-app:nth-child(6){--d:.30s}.why-app:nth-child(7){--d:.36s}
+  .why-app:nth-child(8){--d:.42s}
+  .why-shot{position:relative;max-width:108px;border-radius:21px;padding:4px;background:#0a0819;
+    box-shadow:0 20px 40px rgba(0,0,0,.55),0 0 26px var(--a-glow),inset 0 0 0 1px rgba(255,255,255,.22);
+    transform:rotate(-2.4deg);transition:transform .45s var(--spring)}
+  .why-app:nth-child(even) .why-shot{transform:rotate(2.4deg)}
+  .why-shot img{border-radius:17px}
+  .why-shot::after{content:"";position:absolute;inset:4px;border-radius:17px;pointer-events:none;
+    background:linear-gradient(115deg,rgba(255,255,255,.20) 0%,transparent 32%)}
+  .why-app:hover .why-shot,.why-app:focus-visible .why-shot,.why-app:active .why-shot{transform:rotate(0) translateY(-5px) scale(1.04)}
+  .why-app:hover,.why-app:focus-visible{transform:translateY(-6px);
+    box-shadow:0 28px 54px rgba(0,0,0,.45),0 0 38px var(--a-glow)}
+  .why-app b{min-height:0;padding:5px 10px;border-radius:999px;background:rgba(10,8,32,.45);
+    border:1px solid rgba(255,255,255,.12);align-items:center}
+  @media (max-width:980px){
+    .why{padding:58px 0 48px}
+    .why .section-head::before{width:150px;height:150px;top:-48px}
+    .why-card{padding:24px 22px}
+    .why-strip{padding:16px 18px 18px;scroll-padding-inline:18px;
+      -webkit-mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent);
+              mask-image:linear-gradient(90deg,transparent,#000 26px,#000 calc(100% - 26px),transparent)}
+    .why-app{flex-basis:112px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .why .section-head::before,.why .section-head h2{animation:none}
+    .why-card,.why-shot{transition:none}
+    .why-card:hover,.why-app:hover .why-shot{transform:none}
+    .why-app:nth-child(even) .why-shot{transform:rotate(2.4deg)}
+  }
+
 </style>
 </head>
 <body>
@@ -1576,8 +1668,8 @@
             <div><h3>Nur Assistant</h3><p class="cat" data-bn="ইসলামিক" data-en="Islamic">ইসলামিক</p></div>
           <span class="card-more"><span data-bn="বিস্তারিত" data-en="Details">বিস্তারিত</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></div>
           <p class="desc" data-bn="বাংলা কণ্ঠের সহকারী অ্যাপ — হোম, নামাজ আর সেটিংস, সহজ তিনটি অংশে সাজানো।" data-en="A Bangla voice assistant app — home, prayer and settings in three simple sections.">বাংলা কণ্ঠের সহকারী অ্যাপ — হোম, নামাজ আর সেটিংস, সহজ তিনটি অংশে সাজানো।</p>
-          <p class="meta"><span data-bn="সংস্করণ ১.১.২" data-en="Version 1.1.2">সংস্করণ ১.১.২</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৫ এমবি" data-en="2.5 MB">২.৫ এমবি</span></p>
-          <a class="btn btn-download" href="downloads/NurAssistant-1.1.2.apk" download>
+          <p class="meta"><span data-bn="সংস্করণ ১.২.০" data-en="Version 1.1.2">সংস্করণ ১.২.০</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৬ এমবি" data-en="2.6 MB">২.৬ এমবি</span></p>
+          <a class="btn btn-download" href="downloads/NurAssistant-1.2.0.apk" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
             <span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
           </a>
@@ -1590,8 +1682,8 @@
             <div><h3>BSc Tech Prep</h3><p class="cat" data-bn="পড়াশোনা" data-en="Study">পড়াশোনা</p></div>
           <span class="card-more"><span data-bn="বিস্তারিত" data-en="Details">বিস্তারিত</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></div>
           <p class="desc" data-bn="বিএসসি ইন টেকনোলজির প্রস্তুতি — পড়া, এমসিকিউ অনুশীলন আর সময় ধরে মডেল টেস্ট।" data-en="BSc in Technology preparation — reading, MCQ practice and timed model tests.">বিএসসি ইন টেকনোলজির প্রস্তুতি — পড়া, এমসিকিউ অনুশীলন আর সময় ধরে মডেল টেস্ট।</p>
-          <p class="meta"><span data-bn="সংস্করণ ১.০.৯" data-en="Version 1.0.9">সংস্করণ ১.০.৯</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৭ এমবি" data-en="2.7 MB">২.৭ এমবি</span></p>
-          <a class="btn btn-download" href="downloads/BscTechPrep-1.0.9.apk" download>
+          <p class="meta"><span data-bn="সংস্করণ ১.০.১০" data-en="Version 1.0.9">সংস্করণ ১.০.১০</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৮ এমবি" data-en="2.8 MB">২.৮ এমবি</span></p>
+          <a class="btn btn-download" href="downloads/BscTechPrep-1.0.10.apk" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
             <span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
           </a>
@@ -1604,8 +1696,8 @@
             <div><h3>BSc Notes</h3><p class="cat" data-bn="পড়াশোনা" data-en="Study">পড়াশোনা</p></div>
           <span class="card-more"><span data-bn="বিস্তারিত" data-en="Details">বিস্তারিত</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></div>
           <p class="desc" data-bn="বিষয়ভিত্তিক প্রশ্ন ও উত্তর — প্রশ্নে ট্যাপ করলেই উত্তর চলে আসে।" data-en="Subject-wise questions and answers — tap a question and the answer appears.">বিষয়ভিত্তিক প্রশ্ন ও উত্তর — প্রশ্নে ট্যাপ করলেই উত্তর চলে আসে।</p>
-          <p class="meta"><span data-bn="সংস্করণ ১.০.৫" data-en="Version 1.0.5">সংস্করণ ১.০.৫</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৩ এমবি" data-en="2.3 MB">২.৩ এমবি</span></p>
-          <a class="btn btn-download" href="downloads/BscNotes-1.0.5.apk" download>
+          <p class="meta"><span data-bn="সংস্করণ ১.০.৬" data-en="Version 1.0.6">সংস্করণ ১.০.৬</span><span class="dot" aria-hidden="true"></span><span data-bn="২.৩ এমবি" data-en="2.3 MB">২.৩ এমবি</span></p>
+          <a class="btn btn-download" href="downloads/BscNotes-1.0.6.apk" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
             <span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
           </a>
@@ -1618,8 +1710,8 @@
             <div><h3 data-bn="টিউশন লেজার" data-en="Tuition Ledger">টিউশন লেজার</h3><p class="cat" data-bn="দৈনন্দিন জীবন" data-en="Daily life">দৈনন্দিন জীবন</p></div>
           <span class="card-more"><span data-bn="বিস্তারিত" data-en="Details">বিস্তারিত</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></div>
           <p class="desc" data-bn="টিউশন ও কোচিংয়ের আয়, মাসের বকেয়া, খরচ, ওয়ালেট আর ঋণের হিসাব — এক খাতায়।" data-en="Tuition and coaching income, monthly dues, expenses, wallets and loans — in one ledger.">টিউশন ও কোচিংয়ের আয়, মাসের বকেয়া, খরচ, ওয়ালেট আর ঋণের হিসাব — এক খাতায়।</p>
-          <p class="meta"><span data-bn="সংস্করণ ১.০.২৫" data-en="Version 1.0.25">সংস্করণ ১.০.২৫</span><span class="dot" aria-hidden="true"></span><span data-bn="৩.৩ এমবি" data-en="3.3 MB">৩.৩ এমবি</span></p>
-          <a class="btn btn-download" href="downloads/TuitionLedger-1.0.25.apk" download>
+          <p class="meta"><span data-bn="সংস্করণ ১.০.২৬" data-en="Version 1.0.26">সংস্করণ ১.০.২৬</span><span class="dot" aria-hidden="true"></span><span data-bn="৩.৩ এমবি" data-en="3.3 MB">৩.৩ এমবি</span></p>
+          <a class="btn btn-download" href="downloads/TuitionLedger-1.0.26.apk" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
             <span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
           </a>
@@ -1632,8 +1724,8 @@
             <div><h3 data-bn="আহার" data-en="Ahar">আহার</h3><p class="cat" data-bn="দৈনন্দিন জীবন" data-en="Daily life">দৈনন্দিন জীবন</p></div>
           <span class="card-more"><span data-bn="বিস্তারিত" data-en="Details">বিস্তারিত</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></span></div>
           <p class="desc" data-bn="৩০ দিনের খাবার ও সাপ্লিমেন্ট রুটিন, প্রতিদিনের প্রোটিন আর পানির হিসাব, সময়মতো মনে করিয়ে দেওয়া।" data-en="A 30-day food and supplement routine, daily protein and water tracking, and timely reminders.">৩০ দিনের খাবার ও সাপ্লিমেন্ট রুটিন, প্রতিদিনের প্রোটিন আর পানির হিসাব, সময়মতো মনে করিয়ে দেওয়া।</p>
-          <p class="meta"><span data-bn="সংস্করণ ১.০.৭" data-en="Version 1.0.7">সংস্করণ ১.০.৭</span><span class="dot" aria-hidden="true"></span><span data-bn="৩.৯ এমবি" data-en="3.9 MB">৩.৯ এমবি</span></p>
-          <a class="btn btn-download" href="downloads/Ahar-1.0.7.apk" download>
+          <p class="meta"><span data-bn="সংস্করণ ১.১.০" data-en="Version 1.0.7">সংস্করণ ১.১.০</span><span class="dot" aria-hidden="true"></span><span data-bn="৪.০ এমবি" data-en="4.0 MB">৪.০ এমবি</span></p>
+          <a class="btn btn-download" href="downloads/Ahar-1.1.0.apk" download>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m6.5 10.5 5.5 5.5 5.5-5.5"/><path d="M4 20h16"/></svg>
             <span data-bn="ডাউনলোড করুন" data-en="Download">ডাউনলোড করুন</span>
           </a>
@@ -1834,40 +1926,40 @@
             en:"A Bangla voice assistant app — home, prayer and settings in three simple sections."},
       feats:{bn:["বাংলা কণ্ঠ","হোম, নামাজ, সেটিংস","সহজ ব্যবহার"],
              en:["Bangla voice","Home, prayer, settings","Easy to use"]},
-      meta:{bn:"সংস্করণ ১.১.২ · ২.৫ এমবি",en:"Version 1.1.2 · 2.5 MB"},
-      href:"downloads/NurAssistant-1.1.2.apk", external:false },
+      meta:{bn:"সংস্করণ ১.২.০ · ২.৬ এমবি",en:"Version 1.2.0 · 2.6 MB"},
+      href:"downloads/NurAssistant-1.2.0.apk", external:false },
     { icon:"techprep", c1:"#0f766e", c2:"#134e4a", a3:"#fb923c", glow:"rgba(45,212,191,.42)", btnText:"#ffffff", catText:"#5eead4", catDark:"#0f766e", soft:"rgba(45,212,191,.13)",
       name:{bn:"BSc Tech Prep",en:"BSc Tech Prep"}, cat:{bn:"পড়াশোনা",en:"Study"},
       desc:{bn:"বিএসসি ইন টেকনোলজির প্রস্তুতি — পড়া, এমসিকিউ অনুশীলন আর সময় ধরে মডেল টেস্ট।",
             en:"BSc in Technology preparation — reading, MCQ practice and timed model tests."},
       feats:{bn:["পড়া","এমসিকিউ অনুশীলন","মডেল টেস্ট"],
              en:["Reading","MCQ practice","Model tests"]},
-      meta:{bn:"সংস্করণ ১.০.৯ · ২.৭ এমবি",en:"Version 1.0.9 · 2.7 MB"},
-      href:"downloads/BscTechPrep-1.0.9.apk", external:false },
+      meta:{bn:"সংস্করণ ১.০.১০ · ২.৮ এমবি",en:"Version 1.0.10 · 2.8 MB"},
+      href:"downloads/BscTechPrep-1.0.10.apk", external:false },
     { icon:"notes", c1:"#4f46e5", c2:"#312e81", a3:"#a5b4fc", glow:"rgba(129,140,248,.45)", btnText:"#ffffff", catText:"#a5b4fc", catDark:"#4338ca", soft:"rgba(129,140,248,.15)",
       name:{bn:"BSc Notes",en:"BSc Notes"}, cat:{bn:"পড়াশোনা",en:"Study"},
       desc:{bn:"বিষয়ভিত্তিক প্রশ্ন ও উত্তর — প্রশ্নে ট্যাপ করলেই উত্তর চলে আসে।",
             en:"Subject-wise questions and answers — tap a question and the answer appears."},
       feats:{bn:["বিষয়ভিত্তিক প্রশ্ন","ট্যাপেই উত্তর","পরীক্ষার প্রস্তুতি"],
              en:["Subject questions","Tap for answer","Exam preparation"]},
-      meta:{bn:"সংস্করণ ১.০.৫ · ২.৩ এমবি",en:"Version 1.0.5 · 2.3 MB"},
-      href:"downloads/BscNotes-1.0.5.apk", external:false },
+      meta:{bn:"সংস্করণ ১.০.৬ · ২.৩ এমবি",en:"Version 1.0.6 · 2.3 MB"},
+      href:"downloads/BscNotes-1.0.6.apk", external:false },
     { icon:"ledger", c1:"#f3e5c3", c2:"#e6d2a8", a3:"#c0453e", glow:"rgba(240,213,168,.4)", btnText:"#6b2118", catText:"#a63a34", catDark:"#a63a34", soft:"rgba(192,69,62,.12)",
       name:{bn:"টিউশন লেজার",en:"Tuition Ledger"}, cat:{bn:"দৈনন্দিন জীবন",en:"Daily life"},
       desc:{bn:"টিউশন ও কোচিংয়ের আয়, মাসের বকেয়া, খরচ, ওয়ালেট আর ঋণের হিসাব — এক খাতায়।",
             en:"Tuition and coaching income, monthly dues, expenses, wallets and loans — in one ledger."},
       feats:{bn:["আয় ও বকেয়া","খরচ ও ওয়ালেট","ঋণের হিসাব"],
              en:["Income & dues","Expenses & wallets","Loan records"]},
-      meta:{bn:"সংস্করণ ১.০.২৫ · ৩.৩ এমবি",en:"Version 1.0.25 · 3.3 MB"},
-      href:"downloads/TuitionLedger-1.0.25.apk", external:false },
+      meta:{bn:"সংস্করণ ১.০.২৬ · ৩.৩ এমবি",en:"Version 1.0.26 · 3.3 MB"},
+      href:"downloads/TuitionLedger-1.0.26.apk", external:false },
     { icon:"ahar", c1:"#7c3aed", c2:"#c2410c", a3:"#be185d", glow:"rgba(244,114,182,.45)", btnText:"#ffffff", catText:"#f9a8d4", catDark:"#be185d", soft:"rgba(219,39,119,.15)",
       name:{bn:"আহার",en:"Ahar"}, cat:{bn:"দৈনন্দিন জীবন",en:"Daily life"},
       desc:{bn:"৩০ দিনের খাবার ও সাপ্লিমেন্ট রুটিন, প্রতিদিনের প্রোটিন আর পানির হিসাব, সময়মতো মনে করিয়ে দেওয়া।",
             en:"A 30-day food and supplement routine, daily protein and water tracking, and timely reminders."},
-      feats:{bn:["৩০ দিনের রুটিন","প্রোটিন ও পানি","মনে করিয়ে দেওয়া"],
-             en:["30-day routine","Protein & water","Reminders"]},
-      meta:{bn:"সংস্করণ ১.০.৭ · ৩.৯ এমবি",en:"Version 1.0.7 · 3.9 MB"},
-      href:"downloads/Ahar-1.0.7.apk", external:false },
+      feats:{bn:["নিজের রুটিন নিজে সাজান","প্রোটিন ও পানি","মনে করিয়ে দেওয়া"],
+             en:["Build your own routine","Protein & water","Reminders"]},
+      meta:{bn:"সংস্করণ ১.১.০ · ৪.০ এমবি",en:"Version 1.1.0 · 4.0 MB"},
+      href:"downloads/Ahar-1.1.0.apk", external:false },
     { icon:"ember", c1:"#c2410c", c2:"#431407", a3:"#fb923c", glow:"rgba(251,146,60,.48)", btnText:"#ffffff", catText:"#fdba74", catDark:"#c2410c", soft:"rgba(251,146,60,.14)",
       name:{bn:"EMBERFALL",en:"EMBERFALL"}, cat:{bn:"গেম",en:"Game"},
       desc:{bn:"সাভারের ম্যাপে হালকা ব্যাটল রয়্যাল গেম — তাপ, শব্দ আর অবস্থানই এখানে বাঁচার চাবিকাঠি।",
