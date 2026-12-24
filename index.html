@@ -1740,6 +1740,32 @@
     .phone-dl-alt{grid-area:alt;width:100%}
     .dl-pair .btn{flex:1 1 100%}
   }
+
+  /* Contact buttons (about) */
+  .contact-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;position:relative;z-index:1}
+  .contact-card{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;text-decoration:none;
+    background:linear-gradient(160deg,#ffffff,rgba(255,255,255,.72));border:1px solid rgba(124,92,255,.22);
+    box-shadow:0 14px 30px rgba(33,29,61,.1),inset 0 1px 0 #fff;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+  .contact-card:hover{transform:translateY(-3px);box-shadow:0 20px 40px rgba(33,29,61,.16),inset 0 1px 0 #fff}
+  .contact-card:active{transform:scale(.985)}
+  .contact-card:focus-visible{outline:3px solid #fb7185;outline-offset:3px}
+  .contact-ic{flex:0 0 auto;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:#fff;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 20px rgba(33,29,61,.22)}
+  .contact-ic svg{width:27px;height:27px}
+  .contact-wa .contact-ic{background:linear-gradient(145deg,#25d366,#128c7e)}
+  .contact-wa:hover{border-color:rgba(18,140,126,.5)}
+  .contact-mail .contact-ic{background:linear-gradient(145deg,#7c5cff,#fb7185)}
+  .contact-mail:hover{border-color:rgba(251,113,133,.55)}
+  .contact-txt{min-width:0;text-align:left}
+  .contact-txt small{display:block;font-size:.8rem;font-weight:700;letter-spacing:.02em;color:#6b6590}
+  .contact-txt b{display:block;font-size:1.02rem;font-weight:800;color:#241d52;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .contact-arrow{margin-left:auto;flex:0 0 auto;color:#9a93c4;font-size:1.25rem;font-weight:800}
+  @media (max-width:700px){
+    .contact-row{grid-template-columns:1fr;gap:12px;width:100%}
+    .contact-card{width:100%;padding:15px 16px}
+    .contact-txt b{font-size:.98rem}
+  }
+  @media (prefers-reduced-motion:reduce){.contact-card{transition:none}.contact-card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -2053,6 +2079,18 @@
           <h2 id="about-title" data-bn="ডেভেলপার পরিচিতি" data-en="About the developer">ডেভেলপার পরিচিতি</h2>
           <p data-bn="ওমর ফারুক একজন স্বতন্ত্র অ্যান্ড্রয়েড ডেভেলপার। তিনি কুরআন, দোয়া ও নামাজের সরঞ্জামসহ পড়াশোনা, পারিবারিক নিরাপত্তা, হিসাব আর দৈনন্দিন জীবনের কাজের অ্যাপ বানান — সহজ, পরিষ্কার আর সবার ব্যবহারের উপযোগী করে।" data-en="Omor Faruk is an independent Android developer. He builds useful apps — Quran, dua and prayer tools, study, family safety, accounts and daily-life helpers — kept simple, clean and easy for everyone to use.">ওমর ফারুক একজন স্বতন্ত্র অ্যান্ড্রয়েড ডেভেলপার। তিনি কুরআন, দোয়া ও নামাজের সরঞ্জামসহ পড়াশোনা, পারিবারিক নিরাপত্তা, হিসাব আর দৈনন্দিন জীবনের কাজের অ্যাপ বানান — সহজ, পরিষ্কার আর সবার ব্যবহারের উপযোগী করে।</p>
           <div class="about-chips"><span data-bn="৮টি অ্যাপ" data-en="8 apps">৮টি অ্যাপ</span><span data-bn="বাংলা ও ইংরেজি" data-en="Bangla &amp; English">বাংলা ও ইংরেজি</span><span data-bn="অ্যান্ড্রয়েডের জন্য" data-en="For Android">অ্যান্ড্রয়েডের জন্য</span></div>
+          <div class="contact-row">
+            <a class="contact-card contact-wa" href="https://wa.me/8801826366576" target="_blank" rel="noopener" aria-label="WhatsApp: +8801826366576">
+              <span class="contact-ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.69 8.23 8.23 0 4.55-3.69 8.24-8.23 8.24Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.76-1.84-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.29Z"/></svg></span>
+              <span class="contact-txt"><small data-bn="WhatsApp-এ মেসেজ করুন" data-en="Message on WhatsApp">WhatsApp-এ মেসেজ করুন</small><b data-bn="+৮৮০ ১৮২৬-৩৬৬৫৭৬" data-en="+880 1826-366576">+৮৮০ ১৮২৬-৩৬৬৫৭৬</b></span>
+              <span class="contact-arrow" aria-hidden="true">›</span>
+            </a>
+            <a class="contact-card contact-mail" href="mailto:tanjumanik2020@gmail.com" aria-label="Email: tanjumanik2020@gmail.com">
+              <span class="contact-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+              <span class="contact-txt"><small data-bn="ইমেইল করুন" data-en="Send an email">ইমেইল করুন</small><b>tanjumanik2020@gmail.com</b></span>
+              <span class="contact-arrow" aria-hidden="true">›</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
@@ -2128,7 +2166,7 @@
     <p><b>Omor Faruk</b></p>
     <p class="foot-note">© <span id="footYear">২০২৬</span> <span data-bn="ওমর ফারুক · সব অ্যাপ সবার জন্য ফ্রি" data-en="Omor Faruk · All apps free for everyone">ওমর ফারুক · সব অ্যাপ সবার জন্য ফ্রি</span></p>
     <p data-bn="কাজের অ্যান্ড্রয়েড অ্যাপ, সবার জন্য।" data-en="Useful Android apps, for everyone.">কাজের অ্যান্ড্রয়েড অ্যাপ, সবার জন্য।</p>
-    <nav class="foot-links"><a href="#apps" data-bn="অ্যাপসমূহ" data-en="Apps">অ্যাপসমূহ</a><a href="#about" data-bn="পরিচিতি" data-en="About">পরিচিতি</a><a href="#faq" data-bn="জিজ্ঞাসা" data-en="FAQ">জিজ্ঞাসা</a><a href="#top" data-bn="ওপরে যান" data-en="Back to top">ওপরে যান</a></nav>
+    <nav class="foot-links"><a href="#apps" data-bn="অ্যাপসমূহ" data-en="Apps">অ্যাপসমূহ</a><a href="#about" data-bn="পরিচিতি" data-en="About">পরিচিতি</a><a href="#faq" data-bn="জিজ্ঞাসা" data-en="FAQ">জিজ্ঞাসা</a><a href="https://wa.me/8801826366576" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:tanjumanik2020@gmail.com" data-bn="ইমেইল" data-en="Email">ইমেইল</a><a href="#top" data-bn="ওপরে যান" data-en="Back to top">ওপরে যান</a></nav>
   </div>
 </footer>
 
