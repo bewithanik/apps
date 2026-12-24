@@ -1,0 +1,17 @@
+{
+  "name": "ওমর ফারুকের অ্যাপ — Omor Faruk Apps",
+  "short_name": "ওমরের অ্যাপ",
+  "description": "ওমর ফারুকের তৈরি ৮টি অ্যান্ড্রয়েড অ্যাপ এক ওয়েবসাইটে।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0920",
+  "theme_color": "#14102e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
