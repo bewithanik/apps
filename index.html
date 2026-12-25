@@ -2109,6 +2109,36 @@
     .card-thumb{transition:none}
   }
 
+  /* ===== v29: flagship dark band — Omar's phone screenshot 2026-12-25:
+        section background was only transparent radial glows over the light
+        paper body, so below the sticky phone it turned white and the pale
+        step text vanished. Whole section is now a solid dark green→indigo
+        band, mobile + desktop, no white band or gradient wash. ===== */
+  .flagship{color:#f4f1ff;padding-bottom:72px;
+    border-top:1px solid rgba(212,175,90,.28);
+    border-bottom:1px solid rgba(196,181,253,.18);
+    background:
+      radial-gradient(900px 520px at 18% 22%,rgba(11,110,79,.34),transparent 62%),
+      radial-gradient(700px 420px at 88% 82%,rgba(212,175,90,.12),transparent 60%),
+      linear-gradient(180deg,#06231b 0%,#07211c 34%,#0b1626 72%,#100d26 100%)}
+  .flagship-head h2{color:#ffffff}
+  .flagship .kicker{color:#7ee2b8}
+  .flagship .kicker::before{background:linear-gradient(90deg,#34c78d,#d4af5a)}
+  /* step text stays strong on the dark band, active and inactive */
+  .flag-step h3{color:#f2efff}
+  .flag-step.on h3{color:#ffffff}
+  .flag-step p{color:rgba(244,241,255,.94)}
+  .flag-step.on p{color:#ffffff}
+  .flag-num{color:#7ee2b8}
+  .flag-step.on .flag-num{color:#ffd9a8}
+  @media (max-width:980px){
+    .flagship{padding-bottom:52px}
+    /* sticky phone backdrop matches the band (was indigo fading to
+       transparent over white); short fade into the same dark colour,
+       so steps scrolling under it never sit on a pale wash */
+    .flag-phone-wrap{background:linear-gradient(180deg,#07211c 82%,rgba(7,33,28,0))}
+  }
+
 </style>
 </head>
 <body>
