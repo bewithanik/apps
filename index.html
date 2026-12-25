@@ -2188,6 +2188,33 @@
     #appGrid .card[data-app="5"] .card-thumb{left:12px}
   }
 
+  /* ===== v31: catalogue download buttons centred, full width — Omar's
+         phone screenshot 2026-12-25: buttons sat only in the right
+         content column, indented past the number/thumbnail column and
+         squeezed against the right edge. Mobile: buttons span the whole
+         row (both Nurul Quran buttons), equal margins both sides.
+         Desktop: buttons fill the content column (Nurul Quran's pair
+         shares it in two equal halves), so left edges align row to row
+         and no button is a squeezed pill. ===== */
+  @media (max-width:980px){
+    /* number column ends above the buttons so they can span under it */
+    #appGrid .card-num{grid-row:1/span 3}
+    #appGrid .card .btn-download,#appGrid .card .btn-alt{
+      grid-column:1/-1;justify-self:stretch;width:100%;
+      margin-inline:0;justify-content:center;text-align:center}
+    #appGrid .card .btn-download{grid-row:4}
+    #appGrid .card .btn-alt{grid-row:5}
+  }
+  @media (min-width:981px){
+    #appGrid .card .btn-download,#appGrid .card .btn-alt{
+      justify-self:stretch;width:100%;justify-content:center;text-align:center}
+    /* thumbnail lifts a touch so it clears the full-width button */
+    .card-thumb{top:41%}
+    /* Nurul Quran pair: two equal halves of the content column */
+    #appGrid .card[data-app="0"]{grid-template-columns:76px 1fr 1fr}
+    #appGrid .card[data-app="0"] .btn-alt{margin:0 0 0 12px;width:auto}
+  }
+
 </style>
 </head>
 <body>
