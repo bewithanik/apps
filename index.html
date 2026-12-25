@@ -2046,6 +2046,69 @@
     .phone-zone .phone{animation:none}
   }
 
+
+  /* ===== v28: flagship fault fixes ===== */
+  /* 1) step text/numbers: strong contrast active AND inactive
+        (was opacity:.32 on inactive steps = pale, unreadable) */
+  .flag-step{opacity:1;transform:translateY(10px);padding-left:24px;
+    border-left:3px solid rgba(126,226,184,.28);border-radius:2px;
+    transition:opacity .55s var(--ease-out),transform .55s var(--ease-out),border-color .55s,background .55s}
+  .flag-step.on{opacity:1;transform:none;border-left-color:#d4af5a;
+    background:linear-gradient(90deg,rgba(52,199,141,.10),transparent 62%)}
+  .flag-step h3{color:#e9e4ff}
+  .flag-step.on h3{color:#ffffff}
+  .flag-step p{color:rgba(240,237,255,.92);font-weight:500}
+  .flag-step.on p{color:#ffffff}
+  .flag-num{color:#6ee7b7;text-shadow:0 2px 22px rgba(52,199,141,.35)}
+  .flag-step.on .flag-num{color:#ffd9a8;text-shadow:0 2px 22px rgba(212,175,90,.4)}
+  .flag-pills i{background:rgba(244,241,255,.42)}
+  /* 2) screenshot change: quicker crossfade (observer fires earlier + preload in JS) */
+  .flag-screen img{transition:opacity .55s ease-in-out,transform .55s ease-in-out}
+
+  /* 3) closing panel: text/actions centred in left area, QR fills the right —
+        no empty right side */
+  @media (min-width:821px){
+    .closing-box{display:grid;grid-template-columns:minmax(0,1fr) 216px;
+      column-gap:44px;align-items:center;text-align:center}
+    .closing-box>*{grid-column:1;min-width:0}
+    .closing-box .qr-box{grid-column:2;grid-row:1/span 6;margin:0;justify-self:center;align-self:center}
+    .closing-box h2{margin-inline:auto}
+    .closing-actions{justify-content:center}
+  }
+  @media (max-width:820px){
+    .closing-box{display:block;text-align:center}
+    .closing-box .qr-box{margin:30px auto 0}
+  }
+
+  /* 4) catalogue thumbnails: always visible in-card, desktop + mobile,
+        space reserved so they never cover text or buttons */
+  @media (min-width:981px){
+    /* reserve the right strip for text only; buttons sit below the thumb
+       at the row bottom, so Nurul Quran's two buttons keep their width */
+    #appGrid .card .card-top,#appGrid .card p.desc,#appGrid .card .meta{padding-right:124px}
+    .card-thumb{right:14px;top:44%;width:104px;height:186px;opacity:1;z-index:2;
+      transform:translateY(-50%) rotate(2.5deg);
+      transition:transform .55s var(--spring),opacity .45s var(--ease-out)}
+    #appGrid .card:hover .card-thumb,#appGrid .card:focus-within .card-thumb{
+      opacity:1;transform:translateY(-50%) rotate(0deg) scale(1.04)}
+    #appGrid .card[data-app="7"] .card-thumb{height:132px}
+    #appGrid .card[data-app="7"] .card-thumb img{object-position:center}
+    #appGrid .card .btn-download,#appGrid .card .btn-alt{position:relative;z-index:3}
+  }
+  @media (max-width:980px){
+    .card-thumb{right:4px;top:28px;width:56px;height:100px;opacity:1;z-index:2}
+    #appGrid .card[data-app="5"] .card-thumb{right:16px}
+    #appGrid .card[data-app="7"] .card-thumb{height:76px}
+    #appGrid .card p.desc{padding-right:68px}
+    #appGrid .card .card-top{padding-right:66px}
+    #appGrid .card .meta{padding-right:66px}
+    #appGrid .card .btn-download,#appGrid .card .btn-alt{position:relative;z-index:3}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .flag-step{opacity:1;transform:none;transition:none}
+    .card-thumb{transition:none}
+  }
+
 </style>
 </head>
 <body>
@@ -3300,30 +3363,43 @@
     var steps = Array.prototype.slice.call(document.querySelectorAll("[data-flag-step]"));
     var pills = document.querySelectorAll("#flagPills i");
     var cur = -1, layer = 0;
+    /* preload + decode all three screenshots up front so the
+       crossfade never waits on image loading while scrolling */
+    var preloaded = order.map(function(src){
+      var im = new Image(); im.decoding = "async"; im.src = src;
+      if (im.decode) im.decode().catch(function(){});
+      return im;
+    });
     function show(i){
       if (i === cur || !layers[0] || !order[i]) return;
       cur = i;
       steps.forEach(function(st, j){ st.classList.toggle("on", j === i); });
       Array.prototype.forEach.call(pills, function(pl, j){ pl.classList.toggle("on", j === i); });
       var next = 1 - layer, inc = layers[next], old = layers[layer];
-      var im = new Image();
-      im.onload = function(){
+      function swap(){
         if (cur !== i) return;
         inc.src = order[i];
         void inc.offsetWidth;
         inc.classList.add("on");
         old.classList.remove("on");
         layer = next;
-      };
-      im.src = order[i];
+      }
+      var pre = preloaded[i];
+      if (pre && pre.complete && pre.naturalWidth) swap();
+      else if (pre){ pre.onload = swap; pre.onerror = swap; }
+      else swap();
     }
     if (layers[0] && order[0]){ layers[0].src = order[0]; layers[0].classList.add("on"); cur = 0; }
     if ("IntersectionObserver" in window && steps.length){
+      var lastY = window.pageYOffset || 0;
       var fio = new IntersectionObserver(function(entries){
-        entries.forEach(function(en){
-          if (en.isIntersecting) show(parseInt(en.target.getAttribute("data-flag-step"), 10) || 0);
-        });
-      }, {rootMargin:"-42% 0px -42% 0px", threshold:0});
+        var y = window.pageYOffset || 0, down = y >= lastY; lastY = y;
+        var hit = entries.filter(function(en){ return en.isIntersecting; });
+        if (!hit.length) return;
+        /* scrolling down: take the later step; up: the earlier one */
+        var pick = down ? hit[hit.length - 1] : hit[0];
+        show(parseInt(pick.target.getAttribute("data-flag-step"), 10) || 0);
+      }, {rootMargin:"-20% 0px -48% 0px", threshold:0});
       steps.forEach(function(st){ fio.observe(st); });
     }
     /* catalogue row preview thumbnails from the existing safe screenshots */
