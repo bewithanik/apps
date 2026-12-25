@@ -1813,6 +1813,78 @@
     .rotator .rot-word{transition:none}
     .section-head.reveal h2{clip-path:none;transform:none;transition:none}
   }
+
+  /* ===== v25: BOLD award transformation — visible at a glance ===== */
+  /* declutter: marquee + floating orbit icons gone, trust chips quiet */
+  .marquee{display:none!important}
+  .orbit{display:none!important}
+  .trust-chips{opacity:.75;margin-top:26px}
+  .trust-chips span{background:transparent;border-color:rgba(244,241,255,.18);box-shadow:none}
+  /* hero: new composition, whitespace, huge rotating display line */
+  .hero{padding:132px 0 84px}
+  .hero-grid{gap:76px}
+  .hero .eyebrow{letter-spacing:.24em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:clamp(2.7rem,5.2vw,4.4rem);line-height:1.16;margin:26px 0 8px;max-width:12em}
+  .rotator{display:block;margin:30px 0 0;min-height:0;padding-top:26px;
+    border-top:1px solid rgba(244,241,255,.16)}
+  .rotator .rot-label{display:block;font-size:.74rem;letter-spacing:.3em;margin-bottom:8px}
+  .rotator .rot-word{display:block;min-width:0;white-space:nowrap;
+    font-family:"Baloo Da 2","Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;
+    font-size:clamp(2.9rem,6.4vw,5rem);font-weight:800;line-height:1.22;letter-spacing:-.01em}
+  .hero p.lead{margin-top:26px;font-size:1.06rem;max-width:29em;color:rgba(244,241,255,.72)}
+  .hero-actions{margin-top:34px}
+  /* section headings: much larger */
+  section{padding:96px 0}
+  .section-head{margin-bottom:52px;max-width:46em}
+  .section-head h2{font-size:clamp(2.9rem,6vw,4.3rem);line-height:1.16}
+  .kicker{font-size:.78rem;letter-spacing:.3em}
+  /* catalogue: true numbered hairline rows */
+  #appGrid{display:grid;grid-template-columns:1fr 1fr;column-gap:64px;row-gap:0;
+    border-top:1px solid rgba(244,241,255,.2)}
+  #appGrid .card{display:grid;grid-template-columns:76px minmax(0,1fr);column-gap:20px;
+    align-content:start;padding:38px 10px 36px;background:transparent;border-radius:0;
+    border:0;border-bottom:1px solid rgba(244,241,255,.2);box-shadow:none;height:auto}
+  #appGrid .card:hover{background:rgba(244,241,255,.04);transform:none;box-shadow:none}
+  #appGrid .card::before,#appGrid .card::after{display:none}
+  #appGrid .card-num{grid-column:1;grid-row:1/span 5;display:block;margin:2px 0 0;
+    font-family:"Baloo Da 2","Hind Siliguri",system-ui,sans-serif;
+    font-size:2.7rem;font-weight:800;line-height:1;letter-spacing:0;color:var(--a-cat)}
+  #appGrid .card-num::after{display:none}
+  #appGrid .card-top{grid-column:2;margin-bottom:10px;align-items:center}
+  #appGrid .card .icon-tile{width:56px;height:56px;flex-basis:56px;border-radius:16px}
+  #appGrid .card h3{font-size:1.5rem;line-height:1.25}
+  #appGrid .card p.desc{grid-column:2;font-size:1rem;line-height:1.65;color:rgba(226,222,250,.74)}
+  #appGrid .card .meta{grid-column:2;margin:16px 0 18px;font-size:.92rem;opacity:.85}
+  #appGrid .card .btn-download,#appGrid .card .btn-alt{grid-column:2;justify-self:start;
+    min-height:50px;padding-inline:26px;border-radius:999px}
+  #appGrid .card .btn-alt{margin-top:10px}
+  #appGrid .card-more{font-size:.82rem}
+  /* ledger: cream identity as accent inside the row, red margin kept */
+  #appGrid .card[data-app="5"]{background:linear-gradient(165deg,rgba(255,250,240,.97),rgba(247,236,210,.95));
+    border-radius:20px;border:1px solid rgba(192,69,62,.3);margin:18px 0;padding-inline:22px;
+    box-shadow:inset 6px 0 0 #c0453e}
+  #appGrid .card[data-app="5"] p.desc{color:#6b5744}
+  #appGrid .card[data-app="7"]{background:linear-gradient(165deg,rgba(33,23,19,.55),transparent)}
+  @media (max-width:980px){
+    .hero{padding:104px 0 48px}
+    .hero-grid{gap:40px}
+    h1{font-size:clamp(2.15rem,9.4vw,2.7rem);margin-top:20px}
+    .rotator{margin-top:22px;padding-top:20px}
+    .rotator .rot-word{font-size:clamp(2.3rem,11vw,3rem)}
+    .hero p.lead{margin-top:20px;font-size:.98rem}
+    .trust-chips{display:none}
+    section{padding:64px 0}
+    .section-head{margin-bottom:38px}
+    .section-head h2{font-size:clamp(2.35rem,10.5vw,3rem)}
+    #appGrid{grid-template-columns:1fr}
+    #appGrid .card{grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:30px 2px 28px}
+    #appGrid .card-num{font-size:1.85rem}
+    #appGrid .card h3{font-size:1.32rem}
+    #appGrid .card .icon-tile{width:50px;height:50px;flex-basis:50px}
+    #appGrid .card .btn-download,#appGrid .card .btn-alt{justify-self:stretch}
+    #appGrid .card[data-app="5"]{padding-inline:16px}
+  }
+  @media (prefers-reduced-motion:reduce){.rotator .rot-word{transition:none}}
 </style>
 </head>
 <body>
