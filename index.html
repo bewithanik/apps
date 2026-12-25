@@ -1885,6 +1885,62 @@
     #appGrid .card[data-app="5"]{padding-inline:16px}
   }
   @media (prefers-reduced-motion:reduce){.rotator .rot-word{transition:none}}
+
+  /* ===== v26: live-fault fixes ===== */
+  /* 1) letter-spacing breaks Bangla conjuncts: Bangla labels/headings get none,
+        English keeps the wide-tracked award look */
+  html[lang="bn"] .kicker,html[lang="bn"] .hero .eyebrow,
+  html[lang="bn"] .rotator .rot-label,html[lang="bn"] .featured .tag,
+  html[lang="bn"] .phone-cat,html[lang="bn"] .contact-txt small{
+    letter-spacing:0;text-transform:none}
+  html[lang="bn"] h1,html[lang="bn"] .section-head h2,
+  html[lang="bn"] .rotator .rot-word,html[lang="bn"] .featured h2{letter-spacing:0}
+  html[lang="bn"] .kicker,html[lang="bn"] .hero .eyebrow,
+  html[lang="bn"] .rotator .rot-label{font-size:.92rem}
+  /* 2) আটটি অ্যাপ heading + subline: stacked with real breathing room */
+  .picker-caption{display:flex;flex-direction:column;align-items:center;gap:7px;
+    margin-top:18px;line-height:1.6}
+  .picker-caption b{margin-right:0;font-size:1.22rem;line-height:1.45}
+  .picker-caption span{line-height:1.65}
+  .section-head p{margin-top:16px;line-height:1.75}
+  /* 3) catalogue rows: equal height, meta+buttons pinned to the row bottom,
+        no dead space under the shorter card */
+  #appGrid{align-items:stretch}
+  #appGrid .card{height:100%;align-content:stretch;
+    grid-template-rows:auto auto 1fr auto auto;padding:32px 10px 30px}
+  #appGrid .card p.desc{align-self:start}
+  #appGrid .card .meta{align-self:end}
+  #appGrid .card .btn-download,#appGrid .card .btn-alt{align-self:end}
+  /* ledger cream panel fills its row like the others, no dark margin band */
+  #appGrid .card[data-app="5"]{margin:0;padding-inline:22px}
+  /* Nurul Quran: both download buttons on one row (desktop) so its row
+     is no taller than its neighbour */
+  @media (min-width:981px){
+    #appGrid .card[data-app="0"]{grid-template-columns:76px auto auto;justify-content:start}
+    #appGrid .card[data-app="0"] .card-top,
+    #appGrid .card[data-app="0"] p.desc,
+    #appGrid .card[data-app="0"] .meta{grid-column:2/4}
+    #appGrid .card[data-app="0"] .btn-download{grid-column:2;grid-row:5}
+    #appGrid .card[data-app="0"] .btn-alt{grid-column:3;grid-row:5;margin:0 0 0 12px}
+  }
+  /* 4) no empty dark band before contact; left column filled, contact balanced */
+  #apps{padding-bottom:44px}
+  #about{padding-top:36px!important;padding-bottom:64px;
+    contain-intrinsic-size:auto 560px}
+  #faq{padding-top:36px!important}
+  .about-box{align-items:stretch}
+  .about-mark{align-self:stretch;width:150px;border-radius:24px;
+    background:radial-gradient(circle at 50% 38%,rgba(124,92,255,.16),rgba(251,113,133,.10) 62%,transparent 78%);
+    border:1px solid rgba(124,92,255,.16)}
+  .contact-row{margin-top:24px}
+  @media (max-width:980px){
+    #appGrid .card{padding:28px 2px 26px}
+    #appGrid .card[data-app="5"]{padding-inline:16px}
+    #apps{padding-bottom:28px}
+    #about{padding-top:24px!important;padding-bottom:44px}
+    .about-mark{align-self:center;width:104px;height:104px;border:0;background:none}
+    .picker-caption b{font-size:1.12rem}
+  }
 </style>
 </head>
 <body>
