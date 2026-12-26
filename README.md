@@ -1,7 +1,7 @@
 # Omar's Apps (ওমরের অ্যাপ) — website
 
-Static website showcasing Omar's eight Android apps (developer: Omor Faruk), with direct APK
-downloads for seven of them. Nurul Quran downloads via APKPure because of
+Static website showcasing Omar's nine Android apps (developer: Omor Faruk), with direct APK
+downloads for eight of them. Nurul Quran downloads via APKPure because of
 its large file size.
 
 - `index.html` — the whole site in one self-contained file (inline CSS/JS,
